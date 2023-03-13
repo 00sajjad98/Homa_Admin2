@@ -1,0 +1,1641 @@
+﻿@model List<IndexModel>
+@{
+    ViewData["Title"] = "Homa Agency";
+    Layout = "~/Views/Shared/_ClientLayout.cshtml";
+    string firstURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+    string secondURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+}
+
+<link rel="stylesheet" href="~/client/css/main.homa.css">
+<!-- <link rel="preload" href="/public/js/homa-js.js" as="script">
+<link rel="preload" href="/public/css/main.homa.css" as="stylesheet">
+<link rel="preload" href="/public/js/homa-first-sec.js" as="script">
+<link rel="preload" href="/public/js/homa-city.js" as="script">
+<link rel="preload" href="/public/js/works-shadow-image.js" as="script"> -->
+<script src="@firstURL"></script>
+<link rel="preload" as="script" href="@secondURL" />
+
+
+<body>
+    <div class="lottie-file-wrapper">
+        <lottie-player id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
+    </div>
+    <section id="preloader-wrapper" class="d-grid">
+        <div class="preloader-container m-auto w-100 d-flex align-items-center justify-content-evenly">
+            <!-- 1: bar -->
+            <!-- <div class="relative">
+              <span class="d-block absolute preloader-bar"></span>
+              <span id="preloader-bar" class="d-block absolute preloader-bar2"></span>
+            </div> -->
+            <!-- 2: progress circle -->
+            <!-- <div>
+              <div class="circle-wrap m-auto">
+                <div class="circle">
+                  <div class="mask full rotate">
+                    <div class="fill rotate"></div>
+                  </div>
+                  <div class="mask half">
+                    <div class="fill rotate"></div>
+                  </div>
+                  <div class="inside-circle"> 0% </div>
+                </div>
+              </div>
+            </div> -->
+            <!-- 3: filled circle -->
+            <!-- <div class="filled-circle">
+              <div class="circle relative">
+                <div id="filled-circle" class="inner-circle absolute"></div>
+                <span id="filled-circle-text" class="text pos-center absolute">0 %</span>
+              </div>
+            </div> -->
+            <!-- 4: HOma Wings Design -->
+            <div id="homa-loading-wrapper">
+                <div id="filled-loading-bg" class="absolute" style="z-index:6"></div>
+                <!-- <div class="pos-center absolute">
+                    <span class="homa-loading-percentage text">0</span>
+                    <span class="homa-loading-percentage text">0</span>
+                </div> -->
+                <!-- <span id="homa-loading-percentage" class="text pos-center absolute">00</span> -->
+                <div class="d-flex justify-content-center align-items-center" style="position: fixed;top: 0;left: 0; width: 100vw; height: 100vh;z-index: 7;">
+                    <span id="first-decimal" class="text" style="z-index: 7;">0</span>
+                    <span id="second-decimal" class="text" style="z-index: 7">0</span>
+                </div>
+                <span id="homa-loading-percentage" class="text pos-center absolute d-none">100</span>
+            </div>
+
+        </div>
+        </div>
+
+    </section>
+
+    <div class="whole-home-page">
+        <header class="main-header">
+            <nav class="main-navbar navbar contact-header-navbar">
+                <div class="navbar-wrapper">
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a href="index.html" class="navbar-brand">
+                                <!-- <div class="text-wrapper mr-3"> -->
+                                <div class="text-wrapper">
+                                    <!-- <p class="header-homa-text">homa</p>
+                                    <p class="header-homa-text">branding</p>
+                                    <p class="header-homa-text">agency</p> -->
+                                    <img width="20" height="20" class="homa-text-img" src="~/client/imgs/header/Homa.svg" alt="Homa" />
+                                    <img width="10" height="10" class="branding-text-img" src="~/client/imgs/header/Branding.svg" alt="Branding" />
+                                    <img width="10" height="10" class="agency-text-img" src="~/client/imgs/header/Agency.svg" alt="Agency" />
+                                </div>
+                                <div class="logo-wrapper">
+                                    <div class="homa-blinking-image" alt="Homa Logo"></div>
+                                    <!-- <div id="animation_container" style="background-color:transparent; width:79px; height:50px">
+                                        <canvas id="canvas" width="35%" height="75%" style="position: absolute; display: block; background-color:transparent;"></canvas>
+                                        <div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:79px; height:50px; position: absolute; left: 0px; top: 0px; display: block;">
+                                        </div>
+                                    </div> -->
+                                </div>
+                            </a>
+                        </li>
+
+                        <li class="nav-item d-flex align-items-center">
+                            <button class="btn hamburger-button" onclick="openHamburger()">
+                                <span class="hamburger-lines"></span>
+                                <span class="hamburger-lines"></span>
+                                <span class="hamburger-lines"></span>
+                                <span class="cross-lines1"></span>
+                                <span class="cross-lines2"></span>
+                                <!-- <p class="click-text">click</p> -->
+                            </button>
+                            <a href="index.html" class="nav-link text-muted language-text fw-900">
+                                FA
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+                <!-- <div id="animation_container" style="background-color:transparent; width:1722px; height:48px">
+                    <canvas id="canvas" width="1722" height="48" style="position: absolute; display: block; background-color:transparent;"></canvas>
+                    <div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:1722px; height:48px; position: absolute; left: 0px; top: 0px; display: block;">
+                    </div>
+                </div> -->
+                <div class="navbar-underline-wrapper">
+                </div>
+            </nav>
+            <div class="menu-bar-nav">
+                <ul class="menu-bar-navbar navbar-nav">
+                    <li class="menu-nav-item nav-item home-item">
+                        <a class="menu-nav-link home-link active" asp-action="Index" asp-controller="Home">
+
+                            <span class="home-text">
+                                home
+                            </span>
+                            <span class="home-text">
+                                home
+                            </span>
+                        </a>
+                    </li>
+                    <div class="home-shape"></div>
+                    <li class="menu-nav-item works-item">
+                        <a class="menu-nav-link works-link" asp-action="Work">
+                            <span class="works-text">
+                                works
+                            </span>
+                            <span class="works-text">
+                                works
+                            </span>
+                        </a>
+                    </li>
+                    <div class="works-shape"></div>
+                    <li class="menu-nav-item branding-item">
+                        <a class="menu-nav-link branding-link" asp-action="BrandingPage">
+                            <span class="branding-text">
+                                branding
+                            </span>
+                            <span class="branding-text">
+                                branding
+                            </span>
+                        </a>
+                    </li>
+                    <div class="branding-shape"></div>
+                    <li class="menu-nav-item about-item">
+                        <a class="menu-nav-link about-link" asp-action="AboutUsPage">
+                            <span class="about-text">
+                                about
+                            </span>
+                            <span class="about-text">
+                                about
+                            </span>
+                        </a>
+                    </li>
+                    <div class="about-shape"></div>
+                    <li class="menu-nav-item contact-item">
+                        <a class="menu-nav-link contact-link" asp-action="ContactUs">
+                            <span class="contact-text">
+                                contact
+                            </span>
+                            <span class="contact-text">
+                                contact
+                            </span>
+                        </a>
+                    </li>
+                    <div class="contact-shape"></div>
+                </ul>
+                <div class="mobile-view-social-media">
+                    <ul class="list-unstyled d-flex align-items-end m-0 flex-row">
+                        <li class="icon-lists">
+                            <a href="#" class="nav-link p-0">
+                                <img class="phone-img" src="~/client/imgs/footer/phone-homa.svg" width="50" />
+                            </a>
+                        </li>
+                        <li class="icon-lists">
+                            <a href="#" class="nav-link p-0">
+                                <img class="mail-img" src="~/client/imgs/footer/mail-homa.svg" width="50" />
+                            </a>
+                        </li>
+                        <li class="icon-lists">
+                            <a href="#" class="nav-link p-0">
+                                <img class="instagram-img" src="~/client/imgs/footer/instagram-homa.svg" width="50" />
+                            </a>
+                        </li>
+                        <li class="icon-lists">
+                            <a href="#" class="nav-link p-0">
+                                <img class="linkedIn-img" src="~/client/imgs/footer/linkedIn-homa.svg" width="50" />
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+
+        </header>
+        <main class="">
+
+            <!-- <div class="whole-content"> -->
+
+
+            <section class="basic-section-wrapper">
+                <div class="basic-section">
+
+                    <div class="scroll-icon-wrapper">
+                        <div class="mouse-wrapper position-relative">
+                        </div>
+
+                        <div class="scroll-text-wrapper position-relative">
+                            <!-- <div class="scroll-text">
+
+                            </div> -->
+                            <p class="scroll-text">
+                                scroll
+                            </p>
+                        </div>
+                        <div class="arrow-wrapper">
+                            <!-- <div class="arrow-img">
+
+                            </div> -->
+                            <canvas id="scroll-arrow-canvas" class="arrow-img" height="100%" width="100%"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="indicators-section-wrapper">
+                <div class="section-indicators">
+                    <div class="first-indicator">
+                        <!-- <a class="indicator-navs first-nav" onclick="$(window).scrollTop(1700)" > -->
+                        <!-- divided by 10 -->
+                        <!-- <a class="indicator-navs first-nav" onclick="$(window).scrollTop(170)" > -->
+                        <a class="indicator-navs first-nav" onclick="MoveToSec1()">
+                            <!-- <a class="indicator-navs first-nav" href="#s1"> -->
+                            <div class="indicator-svg">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="second-indicator">
+                        <!-- <a  class="indicator-navs second-nav" onclick="$(window).scrollTop(93000)"> -->
+                        <!-- divided by 10 -->
+                        <!-- <a  class="indicator-navs second-nav" onclick="$(window).scrollTop(9610)"> -->
+                        <a class="indicator-navs second-nav" onclick="MoveToSec2()">
+                            <!-- <a  class="indicator-navs second-nav" href="#s2"> -->
+                            <div class="indicator-svg">
+                            </div>
+                        </a>
+
+                        <!-- <script>
+                            $(".second-nav").click(function() {
+                                $('html, body').animate({
+                                    scrollTop: $("#s2").offset().top
+                                }, 1000);
+                                });
+                        </script> -->
+                    </div>
+                    <div class="third-indicator">
+                        <!-- <a class="indicator-navs third-nav" onclick="$(window).scrollTop(134100)"> -->
+                        <!-- divided by 10 -->
+                        <!-- <a class="indicator-navs third-nav" onclick="$(window).scrollTop(13600)"> -->
+                        <a class="indicator-navs third-nav" onclick="MoveToSec3()">
+                            <!-- <a class="indicator-navs third-nav" href="#s3"> -->
+                            <div class="indicator-svg">
+                            </div>
+                        </a>
+                        <!-- <script>
+                            $(".third-nav").click(function() {
+                                $('html, body').animate({
+                                    scrollTop: $("#s3").offset().top
+                                }, 1000);
+                                });
+                        </script> -->
+                    </div>
+                    <div class="fourth-indicator">
+                        <!-- <a class="indicator-navs fourth-nav" onclick="$(window).scrollTop(153200)"> -->
+                        <!-- divided by 10 -->
+                        <!-- <a class="indicator-navs fourth-nav" onclick="$(window).scrollTop(15320)"> -->
+                        <!-- <a class="indicator-navs fourth-nav" onclick="$(window).scrollTop(15410)"> -->
+                        <a class="indicator-navs fourth-nav" onclick="MoveToSec4()">
+                            <!-- <a class="indicator-navs fourth-nav" href="#s4"> -->
+                            <div class="indicator-svg">
+                            </div>
+                        </a>
+                        <!-- <script>
+                            $(".fourth-nav").click(function() {
+                                $('html, body').animate({
+                                    scrollTop: $("#s4").offset().top
+                                }, 1000);
+                                });
+                        </script> -->
+                    </div>
+                    <div class="fifth-indicator">
+                        <!-- <a class="indicator-navs fifth-nav" onclick="$(window).scrollTop(179100)"> -->
+                        <!-- divided by 10 -->
+                        <!-- <a class="indicator-navs fifth-nav" onclick="$(window).scrollTop(18320)"> -->
+                        <a class="indicator-navs fifth-nav" onclick="MoveToSec5()">
+                            <!-- <a class="indicator-navs fifth-nav" href="#s5"> -->
+                            <div class="indicator-svg">
+                            </div>
+                        </a>
+                        <!-- <script>
+                            $(".fifth-nav").click(function() {
+                                $('html, body').animate({
+                                    scrollTop: $("#s5").offset().top
+                                }, 1000);
+                                });
+                        </script> -->
+                    </div>
+                </div>
+            </div>
+
+            <section class="first-section-wrapper">
+                <div id="s1" class="first-section">
+                    <canvas id="merged-city-bird" width="1200px" height="1080px" style="width: 100%; height: 100%; position: fixed; top: 0;"></canvas>
+                    <!-- <canvas id="bird-shadow-canvas" width="4975px" height="4409px" style="width: 100%; height: 100%; position: fixed; top: 0;"></canvas> -->
+                    <!-- <img id="city" />
+                    <img id="bird"/> -->
+                    <!-- <img id="bird-shadow" /> -->
+                    <div class="first-sentences">
+                        <p class="first-line">
+                            <!-- <span class="first-span first-text-span homa-sentence" data-text = "homa">
+                                homa
+                            </span>
+                            <span class="second-span first-text-span">
+                                is
+                            </span>
+                            <span class="third-span first-text-span">
+                                a
+                            </span>
+                            <span class="fourth-span first-text-span">
+                                real
+                            </span>
+                            <span class="fifth-span first-text-span">
+                                and
+                            </span> -->
+                            <span class="d-flex">
+                                <span class="first-text-span homa-sentence"></span>
+                                <span class="first-text-span homa-sentence"></span>
+                                <span class="first-text-span homa-sentence"></span>
+                                <span class="first-text-span homa-sentence"></span>
+                            </span>
+
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                            </span>
+
+                        </p>
+                        <p data-text="ambitious birds" class="second-line">
+                            <!-- ambitious birds. -->
+                            <!-- <span class="first-text-span">ambitious</span>
+                            <span class="first-text-span">birds.</span> -->
+                            <!-- <span class="first-text-span">.</span> -->
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                                <span class="first-text-span"></span>
+                            </span>
+
+                        </p>
+                    </div>
+
+                    <div class="second-sentences">
+
+                        <p class="first-line">
+                            <!-- <span>and the shadow of</span> -->
+                            <!-- <span class="second-text-span">and</span>
+                            <span class="second-text-span">the</span>
+                            <span class="second-text-span">shadow</span>
+                            <span class="second-text-span">of</span>
+                            <span class="homa-sentence second-text-span">homa</span> -->
+                            <!-- <span>is a myth</span> -->
+                            <!-- <span class="second-text-span">is</span>
+                            <span class="second-text-span">a</span>
+                            <span class="second-text-span">myth</span> -->
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="homa-sentence second-text-span"></span>
+                                <span class="homa-sentence second-text-span"></span>
+                                <span class="homa-sentence second-text-span"></span>
+                                <span class="homa-sentence second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+
+                        </p>
+
+                        <p class="second-line">
+                            <!-- if that falls on someone, ... -->
+                            <!-- <span class="second-text-span">if</span>
+                            <span class="second-text-span">that</span>
+                            <span class="second-text-span">falls</span>
+                            <span class="second-text-span">on</span>
+                            <span class="second-text-span" style="white-space: nowrap;">someone, ...</span> -->
+                            <!-- <span class="second-text-span"> ...</span> -->
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                                <span class="second-text-span"></span>
+                            </span>
+
+                        </p>
+                    </div>
+
+                    <div class="third-sentences">
+                        <p class="first-line">
+                            <!-- it rises to the top and -->
+                            <!-- <span class="third-text-span">it</span>
+                            <span class="third-text-span">rises</span>
+                            <span class="third-text-span">to</span>
+                            <span class="third-text-span">the</span>
+                            <span class="third-text-span">top</span>
+                            <span class="third-text-span">and</span> -->
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                        </p>
+                        <p class="second-line">
+                            <!-- sits at the throne. -->
+                            <!-- <span class="third-text-span">sits</span>
+                            <span class="third-text-span">at</span>
+                            <span class="third-text-span">the</span>
+                            <span class="third-text-span">throne.</span> -->
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                            <span class="d-flex">
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                                <span class="third-text-span"></span>
+                            </span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <!-- <img id="work-shadow" /> -->
+            <canvas id="works-shadow-canvas" style="position: fixed; top:0; left: 0; width: 100%; height:100%;"></canvas>
+            <section id="s2" class="second-section-wrapper">
+                <div class="second-section">
+
+
+                    <div class="whole-works-wrapper">
+                        <h2 class="section-header work-section-header" style="height: 100%;">
+                            works
+                        </h2>
+                        <!-- Dogah -->
+
+                        <div class="dogah-container works-container">
+
+                            <div class="dogah-shadow works-shadow">
+                                <div class="content-wrapper dogah-content-wrapper">
+                                    <p class="content-text dogah-content-text">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet iste eum quia sequi consectetur reiciendis maiores velit qui, ullam non possimus quo laudantium ipsam! Dolore quasi officia similique eius quis.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="dogah-section dogah-work-wrapper work-section">
+                                <div class="box-before-line"></div>
+                                <div class="work-name dogah-name">
+                                    <p class="dogah-text">
+                                        Do´Gaah
+                                    </p>
+                                </div>
+
+
+                                <div class="work-wrapper ">
+                                    <a href="/work-omdane.html" class="dogah" onclick="event.preventDefault()">
+                                        <!-- <img id="dogah-img" src="~/client/imgs/works/dogah2.svg" /> -->
+                                        <!-- <video id="dogah-img">
+                                            <source src="https://www.aparat.com/v/IJN5G" controls/>
+                                        </video> -->
+                                        <iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[0].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true">
+                                        </iframe>
+                                    </a>
+                                </div>
+                                <div class="box-after-line"></div>
+                                <div class="arrow-wrapper ">
+                                    <a href="/work-omdane.html">
+                                        <img class="arrow-shape dogah-arrow-img" src="~/client/imgs/works/arrow-shape.svg" />
+                                    </a>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <!-- End Doagh -->
+                        <!-- ISQI -->
+                        <div class="isqi-container works-container">
+
+                            <div class="isqi-shadow works-shadow">
+                                <div class="content-wrapper isqi-content-wrapper">
+                                    <p class="content-text isqi-content-text">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet iste eum quia sequi consectetur reiciendis maiores velit qui, ullam non possimus quo laudantium ipsam! Dolore quasi officia similique eius quis.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="isqi-section work-section">
+                                <div class="box-before-line"></div>
+                                <div class="work-name isqi-name">
+                                    <p class="isq-text">
+                                        ISQI
+                                    </p>
+                                </div>
+
+                                <div class="work-wrapper">
+                                    <a href="/work-omdane.html" class="isqi" onclick="event.preventDefault()">
+                                        <!-- <img id="isqi-img" src="~/client/imgs/works/isqi2.svg" /> -->
+                                        <iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[1].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" controls>
+                                        </iframe>
+                                    </a>
+                                </div>
+                                <div class="box-after-line"></div>
+                                <div class="arrow-wrapper">
+                                    <a href="/work-omdane.html">
+                                        <img class="arrow-shape" src="~/client/imgs/works/arrow-shape.svg" />
+                                    </a>
+                                </div>
+
+
+                            </div>
+
+
+
+                        </div>
+                        <!-- End ISQI -->
+                        <!-- MRT -->
+                        <div class="mrt-container works-container">
+
+                            <div class="mrt-shadow works-shadow">
+                                <div class="content-wrapper mrt-content-wrapper">
+                                    <p class="content-text mrt-content-text">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet iste eum quia sequi consectetur reiciendis maiores velit qui, ullam non possimus quo laudantium ipsam! Dolore quasi officia similique eius quis.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="mrt-section work-section">
+                                <div class="box-before-line"></div>
+                                <div class="work-name mrt-name">
+                                    <p class="mrt-text">
+                                        MRT
+                                    </p>
+                                </div>
+                                <div class="work-wrapper">
+                                    <a href="/work-omdane.html" class="mrt" onclick="event.preventDefault()">
+                                        <!-- <img id="mrt-img" src="~/client/imgs/works/mrt2.svg" /> -->
+                                        <!-- <img id="mrt-img" src="~/client/imgs/works/mrt2.svg" /> -->
+                                        <video id="dogah-img" src="@Model[2].URLVideo" style="border:none; height:100%; width: 100%;" controls>
+                                            <!-- <source src="https://www.aparat.com/v/IJN5G" type="video/webm" controls/> -->
+                                        </video>
+                                    </a>
+                                </div>
+
+
+
+                                <div class="box-after-line"></div>
+                                <div class="arrow-wrapper">
+                                    <a href="/work-omdane.html">
+                                        <img class="arrow-shape" src="~/client/imgs/works/arrow-shape.svg" />
+                                    </a>
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+                        <!-- End MRT -->
+                    </div>
+
+
+                </div>
+            </section>
+
+
+            <section class="third-section-wrapper">
+                <div id="s3" class="third-section">
+
+                    <h2 class="section-header others-section-header" style="top: 10%;">
+                        & ...
+                    </h2>
+
+
+                    <div class="client-box">
+
+                        <div class="others-wrapper">
+                            <a href="works.html" class="others-link">
+                                <p class="other-text">other</p>
+                                <p class="other-text">clients</p>
+                            </a>
+                        </div>
+
+                        <div class="clients-wrapper">
+                            <div class="before-clients-line"></div>
+                            <div class="clients first-client">
+                                <a href="work-omdane.html" class="client-links fist-link">
+                                    <!-- <img src="~/client/imgs/clients/client1.svg" class="first-client-img"/> -->
+                                    <img src="~/client/imgs/clients/mehr2.svg" class="first-client-img" />
+                                </a>
+                            </div>
+
+                            <div class="clients second-client">
+                                <a href="#" class="client-links second-link">
+                                    <!-- <img src="~/client/imgs/clients/client2.svg" class="second-client-img"/> -->
+                                    <img src="~/client/imgs/clients/conibo2.svg" class="second-client-img" />
+                                </a>
+                            </div>
+
+                            <div class="clients third-client">
+                                <a href="#" class="client-links third-link">
+                                    <!-- <img src="~/client/imgs/clients/client3.svg" class="third-client-img"/> -->
+                                    <img src="~/client/imgs/clients/rhc2.svg" class="third-client-img" />
+                                </a>
+                            </div>
+
+                            <div class="clients fourth-client">
+                                <a href="#" class="client-links fourth-link">
+                                    <!-- <img src="~/client/imgs/clients/client4.svg" class="fourth-client-img"/> -->
+                                    <img src="~/client/imgs/clients/omdone2.svg" class="fourth-client-img" />
+                                </a>
+                            </div>
+                            <div class="clients fifth-client">
+                                <a href="#" class="client-links fifth-link">
+                                    <!-- <img src="~/client/imgs/clients/client5.svg" class="fifth-client-img"/> -->
+                                    <img src="~/client/imgs/clients/nokhbe2.svg" class="fifth-client-img" />
+                                </a>
+                            </div>
+                            <div class="clients sixth-client">
+                                <a href="#" class="client-links sixth-link">
+                                    <!-- <img src="~/client/imgs/clients/client6.svg" class="sixth-client-img"/> -->
+                                    <img src="~/client/imgs/clients/maskan2.svg" class="sixth-client-img" />
+                                </a>
+                            </div>
+                            <div class="clients seventh-client">
+                                <a href="#" class="client-links seventh-link">
+                                    <!-- <img src="~/client/imgs/clients/client7.svg" class="seventh-client-img"/> -->
+                                    <img src="~/client/imgs/clients/asia2.svg" class="seventh-client-img" />
+                                </a>
+                            </div>
+
+                        </div>
+                        <div class="after-clients-line"></div>
+                        <div class="position-relative" style="height: 100%">
+                            <a href="/work-omdane.html">
+                                <!-- <div class="arrow-wrapper client-arrow">
+                                </div> -->
+                                <canvas id="client-arrow-canvas" class="arrow-wrapper client-arrow"></canvas>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </section>
+
+
+
+            <section class="fourth-section-wrapper">
+                <div id="s4" class="fourth-section">
+                    <!-- <img id="remained-city" /> -->
+                    <canvas id="remained-city-canvas" width="1200px" height="1080px" style="width: 100%; height: 100%; position: fixed; top: 0;"></canvas>
+                </div>
+            </section>
+
+
+            <section class="fifth-section-wrapper">
+                <div id="s5" class="fifth-section">
+
+                    <div class="whole-phrases-wrapper">
+
+                        <!-- <div class="phrases-wrap" style="width: 80%; margin: 0 auto; min-height: 620px;"> -->
+                        <div class="phrases-wrap" style="width: 80%; margin: 0 auto; min-height: 700px;">
+                            <div class="phrases first-line">
+                                <p class="first-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="second-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="third-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="fourth-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="fifth-text">
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="sixth-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                                <p class="seventh-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div>
+                            <!-- <div class="phrases second-line">
+                                <p class="second-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div> -->
+                            <!-- <div class="phrases third-line">
+                                <p class="third-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+
+                            </div> -->
+                            <!-- <div class="phrases fourth-line">
+                                <p class="fourth-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                   <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                   </span>
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div> -->
+                            <!-- <div class="phrases fifth-line">
+                                <p class="fifth-text">
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                   <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                   </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div> -->
+                            <!-- <div class="phrases sixth-line">
+                                <p class="sixth-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div> -->
+                            <!-- <div class="phrases seventh-line">
+                                <p class="seventh-text">
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                        <span class="fifth-text-span"></span>
+                                    </span>
+                                    <span class="d-flex">
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                        <span class="bold-text fifth-text-span"></span>
+                                    </span>
+                                </p>
+                            </div> -->
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- </div> -->
+
+
+        </main>
+        <footer class="main-footer">
+            <div class="footer-wrapper test-wrapper">
+                <div class="footer-highlight">
+                </div>
+                <div class="footer-box row justify-content-center">
+                    <div class="footer-phrase-wrapper col-12">
+                        <div class="row col-12 justify-content-center">
+                            <div class="col-10 p-0">
+                                <div class="col-6 footer-phrase">
+                                    <p class="footer-first mb-10"> <span class="bolder-text">homa</span> is a real and ambitious birds.</p>
+                                    <p class="footer-second mb-10 d-none d-sm-block">
+                                        and the shadow of <span class="bolder-text">homa</span> is a myth if that
+                                    </p>
+                                    <p class="d-none d-sm-block">falls on someone,</p>
+                                    <p class="footer-second-mobile d-block d-sm-none">
+                                        and the shadow of <span class="bolder-text">homa</span> is a myth if that falls on someone,
+                                    </p>
+                                    <p class="footer-third"> it rises to the top and sits at the throne. </p>
+                                    <p>
+                                        from this myth we have made a reality along with creating a unique identity for the products and services of our companions.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row row-cols-2 pl-0 col-10 footer-nav-wrapper">
+                        <div class="icon-row pr-0 row col-12">
+
+                            <!-- <div class="row row-cols-4 col-6 justify-content-end ml-auto mr-0">
+                                <ul class="list-unstyled d-flex align-items-end m-0 flex-row">
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="phone-img" src="~/client/imgs/footer/phone-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="mail-img" src="~/client/imgs/footer/mail-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="instagram-img" src="~/client/imgs/footer/instagram-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="linkedIn-img" src="~/client/imgs/footer/linkedIn-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div> -->
+
+                        </div>
+                        <div class="row desktop-margin mt-30 col-12">
+                            <div class="left-footer row col-6 px-0">
+                                <!-- <div class="col-12"></div> -->
+                                <nav class="footer-nav col-12 px-0">
+                                    <ul class="list-unstyled navbar-nav d-flex desktop-footer-nav flex-row row row-cols-2" style="padding: 0 15px; padding-right: 0;">
+                                        <li class="nav-item">
+                                            <a asp-action="Index" asp-controller="Home" class="nav-link active">HOME</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="ContactUs" class="nav-link">CONTACT</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="CareersPage" class="nav-link">CAREERS</a>
+                                        </li>
+                                    </ul>
+                                    <ul class="list-unstyled navbar-nav mobile-footer-nav d-flex flex-row row row-cols-2" style="padding: 0 15px; padding-right: 0;">
+                                        <li class="nav-item">
+                                            <a asp-action="Index" asp-controller="Home" class="nav-link active">HOME</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                            <a asp-action="ContactUs" class="nav-link">CONTACT</a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                            <a asp-action="CareersPage" class="nav-link">CAREERS</a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                                <!-- <nav class="footer-nav col-12">
+                                    <ul class="list-unstyled navbar-nav flex-column col-4">
+                                        <li class="nav-item">
+                                            <a href="index.html" class="nav-link">HOME</a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                                <nav class="footer-nav col-6">
+                                    <ul class="list-unstyled navbar-nav flex-column">
+                                        <li class="nav-item">
+                                            <a href="works-by-brands.html" class="nav-link active">WORKS by Brands</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="works-by-items.html" class="nav-link">WORKS by Items</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="branding.html" class="nav-link">BRANDING</a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                                <nav class="footer-nav col-6">
+                                    <ul class="list-unstyled navbar-nav flex-column">
+                                        <li class="nav-item">
+                                            <a href="about.html" class="nav-link">ABOUT</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="contact.html" class="nav-link">CONTACT</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="#" class="nav-link">CAREER</a>
+                                        </li>
+                                    </ul>
+                                </nav> -->
+                            </div>
+
+                            <div class="right-footer col-6 d-flex flex-column justify-content-end align-items-end">
+
+                                <ul class="list-unstyled d-flex align-items-end m-0 flex-row">
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="phone-img" src="~/client/imgs/footer/phone-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="mail-img" src="~/client/imgs/footer/mail-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="instagram-img" src="~/client/imgs/footer/instagram-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                    <li class="icon-lists">
+                                        <a href="#" class="nav-link p-0">
+                                            <img class="linkedIn-img" src="~/client/imgs/footer/linkedIn-homa.svg" width="50" />
+                                        </a>
+                                    </li>
+                                </ul>
+
+                                <div class="address-info">
+                                    <p> No. 10, West Ordibehesht </p>
+                                    <p> Alley South Makooyipour St. </p>
+                                    <p> Zafaraniyeh, Tehran IRAN </p>
+                                    <p class="phone-info">
+
+                                        <span>
+                                            +98
+                                        </span>
+                                        <span>
+                                            21
+                                        </span>
+                                        <span>
+                                            26
+                                        </span>
+                                        <span>
+                                            80
+                                        </span>
+                                        <span>
+                                            8600
+                                        </span>
+
+                                    </p>
+                                </div>
+                                <!-- <div class="phone-info">
+
+                                </div> -->
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+                <div class="last-line pl-1 col-12">
+                    <div class="row col-12 justify-content-center">
+                        <div class="col-10 row px-0">
+                            <div class="p-0">
+                                <p class="copy-right-text position-relative">
+                                    <span class="copy-right-symbol">&copy; 2006-2022</span>
+                                    Homa Branding Agency. All rights reserved.
+                                    <!-- <div class=" line-wrapper ">
+
+                                    </div> -->
+                                </p>
+                            </div>
+                            <!-- <div class="col-6 p-0 line-wrapper ">
+
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- <div id="overlay">
+        <div id="progstat"></div>
+        <div id="progress"></div>
+    </div> -->
+
+    <script src="@secondURL"></script>
+
+
+    <script>
+
+        class Preloader {
+            #c = 0;
+            #percentage = 0;
+            #length = 0;
+            #elements = [];
+
+            #loaderStep = () => { };
+            #loadingFinished = () => { };
+            #step = (c, p) => {
+                setTimeout(() => {
+                    this.#loaderStep(c, p);
+                    if (Math.round(p) == 100) {
+                        setTimeout(() => {
+                            this.#loadingFinished();
+                        }, 100);
+                    }
+                }, c * 100);
+            };
+
+            handleLoad() {
+                this.#percentage = (++this.#c * 100) / this.#length;
+                this.#step(this.#c, this.#percentage);
+            }
+
+            constructor(numOfAjaxRequests, loaderStep, loadingFinished) {
+                this.#elements = [
+                    ...document.querySelectorAll('script'),
+                    ...document.querySelectorAll("link"),
+                    ...document.querySelectorAll('img:not([loading="lazy"])'),
+                    ...document.querySelectorAll('object:not([loading="lazy"])'),
+                    ...document.querySelectorAll('canvas'),
+                    ...document.querySelectorAll('span'),
+                    ...document.querySelectorAll('link[rel="stylesheet"]'),
+                    ...document.querySelectorAll('link[rel="preload"]'),
+                    ...document.querySelectorAll('svg'),
+                    ...document.querySelectorAll('lottie-palyer')
+                ];
+                this.#length = this.#elements.length + numOfAjaxRequests;
+
+                if (typeof loaderStep == "function") this.#loaderStep = loaderStep;
+                if (typeof loadingFinished == "function")
+                    this.#loadingFinished = loadingFinished;
+
+                // for (let elem of this.#elements) {
+                //   if (elem.isConnected) this.handleLoad();
+                //   else elem.addEventListener("load", this.handleLoad.bind(this));
+                // }
+
+                for (let elem of this.#elements) {
+                    if (elem.isConnected) this.handleLoad();
+                    //   else window.addEventListener("load", this.handleLoad.bind(this))
+                    else window.addEventListener("load", this.handleLoad.bind(this))
+                }
+
+
+
+            }
+        }
+
+        const preloader = new Preloader(
+            0,
+            function (c, p) {
+                document.querySelector("body").style.overflowY = "hidden !important"
+                // 1: bar
+                // document.getElementById("preloader-bar").style.width = p + "%";
+
+                // 2: progress circle
+                // document.querySelectorAll("#preloader-wrapper .rotate").forEach((elem) => {
+                //   elem.style.transform = `rotate(${(p * 180) / 100}deg)`;
+                // });
+                // document.querySelector("#preloader-wrapper .inside-circle").innerHTML =
+                //   Math.round(p) + "%";
+
+                // 3: filled circle
+                // document.getElementById("filled-circle").style.top = 100 - p + "%";
+                // document.getElementById("filled-circle-text").innerHTML =
+                //   Math.round(p) + "%";
+
+                // 3: homa wings loading
+                document.getElementById("filled-loading-bg").style.top = 0 + p + "%";
+                // document.getElementById("homa-loading-percentage").innerHTML = Math.round(p).toString().padStart(2,'0');
+                document.getElementById("lotti-file").classList.remove("animated");
+                let leftSpanAmount = Math.round(p).toString().substr(0, 1);
+                let rightSpanAmount = Math.round(p).toString().substr(1, 1);
+                if (Math.round(p) === 100) {
+                    document.getElementById("homa-loading-percentage").style = "block";
+                }
+                else {
+                    document.getElementById("first-decimal").innerHTML = (Math.round(p).toString().length === 1) ? "0" : leftSpanAmount;
+                    document.getElementById("second-decimal").innerHTML = (Math.round(p).toString().length === 1) ? leftSpanAmount : rightSpanAmount;
+                }
+                // var counter = document.querySelectorAll(".homa-loading-percentage");
+                // counter[0].innerHTML = Math.round(p).toString().substr(0,1);
+                // counter[1].innerHTML = Math.round(p).toString().substr(1,1);
+            },
+            function () {
+                document.getElementById("lotti-file").classList.add("animated");
+                // document.querySelector("lottie-player").classList.add("animated");
+                setTimeout(() => {
+                    document.querySelector(".lottie-file-wrapper").style.display = "none !important";
+                    document.querySelector(".lottie-file-wrapper").style = "visibility:hidden !important; opacity:0";
+                    document.getElementById("lotti-file").style.display = "none";
+                    document.querySelector(".whole-home-page").style.display = "block";
+                    document.getElementById("lotti-file").style = "visibility:hidden !important; opacity:0";
+
+                }, 1000);
+                document.getElementById("preloader-wrapper").style.display = "none";
+
+            }
+        );
+
+        window.addEventListener("load", () => {
+            window.scrollTo(0, 0);
+        })
+
+        window.addEventListener("DOMContentLoaded", () => {
+            window.scrollTo(0, 0);
+        })
+
+
+    </script>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"
+            integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap-datepicker.js"></script>
+    <script src="~/client/js/vendor/bootstrap-notify.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap-tagsinput.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="~/client/js/homa-js.js" type="text/javascript"></script>
+    <script src="~/client/js/homa-first-sec.js" type="text/javascript"></script>
+    <script src="~/client/js/works-shadow-image.js" type="text/javascript"></script>
+    <script src="~/client/js/homa-city.js" type="text/javascript"></script>
+</body>

@@ -1,0 +1,201 @@
+﻿
+<script src="https://cdn.ckeditor.com/ckeditor5/36.0.1/classic/ckeditor.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+
+<script>
+
+    //#region About us
+
+    var FirstParagraph_AboutUs_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#FirstParagraph'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+    var SecondParagraph_AboutUs_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#SecondParagraph'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+    //#endregion
+
+
+    //#region Branding
+
+    var BrandingTitle_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#BrandingTitle'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+    //#endregion
+
+
+    //#region WorkBrand
+
+    var WorkBrand_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#BrandDescription'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+
+    var WorkBrandContentFirstDescription_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#FirstDescription'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+
+    var WorkBrandContentSecondDescription_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#SecondDescription'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+    var WorkBrandByItemDescription_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#DescriptionWorkBrandByItem'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+    //#endregion
+
+    var BrandingPhase_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#PhaseContent'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+    // Initialization
+    jQuery(document).ready(function () {
+        FirstParagraph_AboutUs_Ckeditor.init();
+        SecondParagraph_AboutUs_Ckeditor.init();
+        BrandingTitle_Branding_Ckeditor.init();
+        WorkBrand_Branding_Ckeditor.init();
+        WorkBrandContentFirstDescription_Branding_Ckeditor.init();
+        WorkBrandContentSecondDescription_Branding_Ckeditor.init();
+        WorkBrandByItemDescription_Branding_Ckeditor.init();
+        BrandingPhase_Branding_Ckeditor.init();
+    });
+</script>

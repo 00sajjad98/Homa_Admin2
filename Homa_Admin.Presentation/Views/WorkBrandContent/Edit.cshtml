@@ -1,0 +1,430 @@
+﻿@model WorkBrandContent
+
+<div class="stepper stepper-pills stepper-column d-flex flex-column flex-xl-row flex-row-fluid" id="kt_modal_create_app_stepper">
+    <!--begin::Aside-->
+    <div class="d-flex justify-content-center justify-content-xl-start flex-row-auto w-100 w-xl-300px">
+        <!--begin::Nav-->
+        <div class="stepper-nav ps-lg-10">
+            <!--begin::Step 1-->
+            <div class="stepper-item current" data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-40px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon w-40px h-40px">
+                    <i class="stepper-check fas fa-check"></i>
+                    <span class="stepper-number">1</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                    <h3 class="stepper-title">Title</h3>
+                    <div class="stepper-desc">please completed your Title</div>
+                </div>
+                <!--end::Label-->
+            </div>
+            <!--end::Step 1-->
+            <!--begin::Step 2-->
+            <div class="stepper-item " data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-40px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon w-40px h-40px">
+                    <i class="stepper-check fas fa-check"></i>
+                    <span class="stepper-number">2</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                    <h3 class="stepper-title">Year Number</h3>
+                    <div class="stepper-desc">please completed your Year Number</div>
+                </div>
+                <!--end::Label-->
+            </div>
+            <!--end::Step 2-->
+            <!--begin::Step 3-->
+            <div class="stepper-item " data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-40px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon w-40px h-40px">
+                    <i class="stepper-check fas fa-check"></i>
+                    <span class="stepper-number">3</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                    <h3 class="stepper-title">First Column</h3>
+                    <div class="stepper-desc">please completed your First Column</div>
+                </div>
+                <!--end::Label-->
+            </div>
+            <!--end::Step 3-->
+            <div class="stepper-item " data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-40px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon w-40px h-40px">
+                    <i class="stepper-check fas fa-check"></i>
+                    <span class="stepper-number">4</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                    <h3 class="stepper-title">Second Column</h3>
+                    <div class="stepper-desc">please completed your Second Column</div>
+                </div>
+                <!--end::Label-->
+            </div>
+
+        </div>
+        <!--end::Nav-->
+    </div>
+    <!--begin::Aside-->
+    <!--begin::Content-->
+    <div class="flex-row-fluid py-lg-5 px-lg-15">
+        <!--begin::Form-->
+        <form class="form" novalidate="novalidate" id="kt_modal_create_app_form" asp-controller="WorkBrandContent" asp-action="Edited" method="post" enctype="multipart/form-data">
+
+            <!--begin::Step 1-->
+            <div class="current" data-kt-stepper-element="content">
+
+                <div class="w-100">
+                    <!--begin::Input group-->
+                    <div class="fv-row mb-10">
+                        <!--begin::Label-->
+                        <label class="d-flex align-items-center fs-5 fw-bold mb-2">
+                            <span class="required">Title</span>
+                            <i class="fas fa-exclamation-circle ms-2 fs-7" data-bs-toggle="tooltip" title="is required"></i>
+                        </label>
+                        <!--end::Label-->
+                        <!--begin::Input-->
+                        <input type="text" class="form-control form-control-lg form-control-solid" asp-for="Title" />
+                        <input type="hidden" asp-for="WorkBrandId" value="@Model.WorkBrandId" />
+                        <input type="hidden" asp-for="Id" />
+                        <input type="hidden" asp-for="DateModified" />
+                        <input type="hidden" asp-for="DateCreated" />
+                        <input type="hidden" asp-for="CreatedDataBy" />
+                        <input type="hidden" asp-for="ModifiedDataBy" />
+                        <input type="hidden" asp-for="FirstImageName" />
+                        <input type="hidden" asp-for="SecondImageName" />
+                        <input type="hidden" asp-for="IsHide" />
+                        <!--end::Input-->
+                    </div>
+                    <!--end::Input group-->
+
+                </div>
+
+            </div>
+
+            <div data-kt-stepper-element="content">
+
+
+                <div class="w-100">
+                    <!--begin::Input group-->
+                    <div class="fv-row mb-10">
+                        <!--begin::Label-->
+                        <label class="d-flex align-items-center fs-5 fw-bold mb-2">
+                            <span class="required">Year Number</span>
+                            <i class="fas fa-exclamation-circle ms-2 fs-7" data-bs-toggle="tooltip" title="is required"></i>
+                        </label>
+                        <!--end::Label-->
+                        <!--begin::Input-->
+                        <input type="text" class="form-control form-control-lg form-control-solid" asp-for="YearNumber" />
+                        <!--end::Input-->
+                    </div>
+                    <!--end::Input group-->
+
+                </div>
+
+            </div>
+            <!--end::Step 1-->
+            <!--begin::Step 1-->
+            <div data-kt-stepper-element="content">
+                <div class="w-100 position-relative">
+                    <div class="card card-flush py-4">
+
+                        <!--begin::Card body-->
+                        <div class="card-body pt-0">
+                            <!--begin::Input group-->
+                            <div class="fv-row">
+                                <!--begin::Input-->
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="firstColumn" id="firstColumn" onchange="ShowDiv('#kt_ecommerce_add_product_shipping1_1')" @((!string.IsNullOrEmpty(Model.FirstDescription) ? "checked":"" ))>
+                                    <label class="form-check-label">write a text</label>
+                                </div>
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="firstColumn" id="firstColumn" onchange="ShowDiv('#kt_ecommerce_add_product_shipping1_2')" @((!string.IsNullOrEmpty(Model.FirstImageName) ? "checked":"" ))>
+                                    <label class="form-check-label">Upload a Photo</label>
+                                </div>
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="firstColumn" id="firstColumn" on onchange="ShowDiv('#kt_ecommerce_add_product_shipping1_3')" @((!string.IsNullOrEmpty(Model.FirstVideoUrl) ? "checked":"" ))>
+                                    <label class="form-check-label">Video</label>
+                                </div>
+                                <!--end::Input-->
+                                <!--begin::Description-->
+                                <!--end::Description-->
+                            </div>
+                            <!--end::Input group-->
+                            <!--begin::Shipping form-->
+                            <div id="kt_ecommerce_add_product_shipping1_1" style="@((!string.IsNullOrEmpty(Model.FirstDescription) ? "display:block":"display:none" ))" class="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Text</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <textarea type="text" asp-for="FirstDescription" class="form-control mb-2" rows="12"></textarea>
+                                    <!--end::Editor-->
+                                </div>
+                                <!--end::Input group-->
+                                <!--begin::Input group-->
+                                <!--end::Input group-->
+                            </div>
+                            <div id="kt_ecommerce_add_product_shipping1_2" style="@((!string.IsNullOrEmpty(Model.FirstImageName) ? "display:block":"display:none" ))" class="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Text</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <input type="file" asp-for="FirstImageName" name="FirstImageName" class="form-control mb-2" />
+                                    <!--end::Editor-->
+                                </div>
+                            </div>
+                            <div id="kt_ecommerce_add_product_shipping1_3" style="@((!string.IsNullOrEmpty(Model.FirstVideoUrl) ? "display:block":"display:none" ))" class="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Video URL</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <input type="url" asp-for="FirstVideoUrl" class="form-control mb-2" />
+                                    <!--end::Editor-->
+                                </div>
+                                <!--end::Input group-->
+                                <!--begin::Input group-->
+                                <!--end::Input group-->
+                            </div>
+
+                            <!--end::Card header-->
+                        </div>
+                    </div>
+                </div>
+                <!--end::Step 1-->
+            </div>
+            <div data-kt-stepper-element="content">
+                <div class="w-100 position-relative">
+                    <div class="card card-flush py-4">
+
+                        <!--begin::Card body-->
+                        <div class="card-body pt-0">
+                            <!--begin::Input group-->
+                            <div class="fv-row">
+                                <!--begin::Input-->
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="secondColumn" id="secondColumn" onchange="ShowDiv2('#kt_ecommerce_add_product_shipping2_1')" @((!string.IsNullOrEmpty(Model.SecondDescription) ? "checked":"" ))>
+                                    <label class="form-check-label">write a text</label>
+                                </div>
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="secondColumn" id="secondColumn" onchange="ShowDiv2('#kt_ecommerce_add_product_shipping2_2')" @((!string.IsNullOrEmpty(Model.SecondImageName) ? "checked":"" ))>
+                                    <label class="form-check-label">Upload a Photo</label>
+                                </div>
+                                <div class="form-check form-check-custom form-check-solid mb-2">
+                                    <input class="form-check-input" type="radio" name="secondColumn" id="secondColumn" on onchange="ShowDiv2('#kt_ecommerce_add_product_shipping2_3')" @((!string.IsNullOrEmpty(Model.SecondVideoUrl) ? "checked":"" ))>
+                                    <label class="form-check-label">Video</label>
+                                </div>
+                                <!--end::Input-->
+                                <!--begin::Description-->
+                                <!--end::Description-->
+                            </div>
+                            <!--end::Input group-->
+                            <!--begin::Shipping form-->
+                            <div id="kt_ecommerce_add_product_shipping2_1" style="@((!string.IsNullOrEmpty(Model.SecondDescription) ? "display:block":"display:none" ))" class="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Text</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <textarea type="text" asp-for="SecondDescription" class="form-control mb-2" rows="12"></textarea>
+                                    <!--end::Editor-->
+                                </div>
+                                <!--end::Input group-->
+                                <!--begin::Input group-->
+                                <!--end::Input group-->
+                            </div>
+                            <div id="kt_ecommerce_add_product_shipping2_2" style="@((!string.IsNullOrEmpty(Model.SecondImageName) ? "display:block":"display:none" ))" class="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Text</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <input type="file" asp-for="SecondImageName" name="SecondImageName" class="form-control mb-2" />
+                                    <!--end::Editor-->
+                                </div>
+                            </div>
+                            <div id="kt_ecommerce_add_product_shipping2_3" style="@((!string.IsNullOrEmpty(Model.SecondVideoUrl) ? "display:block":"display:none" ))" cclass="mt-10">
+                                <!--begin::Input group-->
+                                <div class="mb-10 fv-row">
+                                    <!--begin::Label-->
+                                    <label class="form-label">Video URL</label>
+                                    <!--end::Label-->
+                                    <!--begin::Editor-->
+                                    <input type="url" asp-for="SecondVideoUrl" class="form-control mb-2" />
+                                    <!--end::Editor-->
+                                </div>
+                                <!--end::Input group-->
+                                <!--begin::Input group-->
+                                <!--end::Input group-->
+                            </div>
+                            <button type="submit" class="btn btn-lg btn-primary float-end" style="margin-top: 31px;position: absolute;right: 0;">
+                                <span class="indicator-label">
+                                    Submit
+                                    <!--begin::Svg Icon | path: icons/duotune/arrows/arr064.svg-->
+                                    <span class="svg-icon svg-icon-3 ms-2 me-0">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                            <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1" transform="rotate(-180 18 13)" fill="currentColor" />
+                                            <path d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z" fill="currentColor" />
+                                        </svg>
+                                    </span>
+                                    <!--end::Svg Icon-->
+                                </span>
+                                <span class="indicator-progress">
+                                    Please wait...
+                                    <span class="spinner-border spinner-border-sm align-middle ms-2"></span>
+                                </span>
+                            </button>
+                            <!--end::Card header-->
+                        </div>
+                    </div>
+                </div>
+                <!--end::Step 1-->
+            </div>
+
+            <div class="d-flex flex-stack pt-10">
+                <!--begin::Wrapper-->
+                <div class="me-2">
+                    <button type="button" class="btn btn-lg btn-light-danger me-3" data-kt-stepper-action="previous">
+                        <!--begin::Svg Icon | path: icons/duotune/arrows/arr063.svg-->
+                        <span class="svg-icon svg-icon-3 me-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect opacity="0.5" x="6" y="11" width="13" height="2" rx="1" fill="currentColor" />
+                                <path d="M8.56569 11.4343L12.75 7.25C13.1642 6.83579 13.1642 6.16421 12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75L5.70711 11.2929C5.31658 11.6834 5.31658 12.3166 5.70711 12.7071L11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25C13.1642 17.8358 13.1642 17.1642 12.75 16.75L8.56569 12.5657C8.25327 12.2533 8.25327 11.7467 8.56569 11.4343Z" fill="currentColor" />
+                            </svg>
+                        </span>
+                        <!--end::Svg Icon-->Back
+                    </button>
+                </div>
+                <!--end::Wrapper-->
+                <!--begin::Wrapper-->
+                <div>
+
+                    <button type="button" class="btn btn-lg btn-primary" data-kt-stepper-action="next">
+                        Continue
+                        <!--begin::Svg Icon | path: icons/duotune/arrows/arr064.svg-->
+                        <span class="svg-icon svg-icon-3 ms-1 me-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1" transform="rotate(-180 18 13)" fill="currentColor" />
+                                <path d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z" fill="currentColor" />
+                            </svg>
+                        </span>
+                        <!--end::Svg Icon-->
+                    </button>
+                </div>
+                <!--end::Wrapper-->
+            </div>
+
+            <!--end::Actions-->
+
+        </form>
+
+        <!--end::Form-->
+    </div>
+    <!--end::Content-->
+</div>
+<!--end::Stepper-->
+
+<script>var hostUrl = "assets/";</script>
+<script src="~/assets/plugins/global/plugins.bundle.js"></script>
+<script src="~/assets/js/scripts.bundle.js"></script>
+<script src="~/assets/plugins/custom/fullcalendar/fullcalendar.bundle.js"></script>
+<script src="~/assets/plugins/custom/datatables/datatables.bundle.js"></script>
+<script src="~/assets/js/widgets.bundle.js"></script>
+<script src="~/assets/js/custom/widgets.js"></script>
+<script src="~/assets/js/custom/apps/chat/chat.js"></script>
+<script src="~/assets/js/custom/utilities/modals/upgrade-plan.js"></script>
+<script src="~/assets/js/custom/utilities/modals/create-app.js"></script>
+<script src="~/assets/js/custom/utilities/modals/users-search.js"></script>
+<script src="~/assets/js/JQuery.js"></script>
+
+<script src="https://cdn.ckeditor.com/ckeditor5/36.0.1/classic/ckeditor.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+<script>
+    function ShowDiv(item) {
+        $("#kt_ecommerce_add_product_shipping1_1").hide();
+        $("#kt_ecommerce_add_product_shipping1_2").hide();
+        $("#kt_ecommerce_add_product_shipping1_3").hide();
+        $(item).show();
+    }
+
+    function ShowDiv2(item) {
+        $("#kt_ecommerce_add_product_shipping2_1").hide();
+        $("#kt_ecommerce_add_product_shipping2_2").hide();
+        $("#kt_ecommerce_add_product_shipping2_3").hide();
+        $(item).show();
+    }
+
+    var WorkBrandContentFirstDescription_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#FirstDescription'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+
+    var WorkBrandContentSecondDescription_Branding_Ckeditor = function () {
+        // Private functions
+        var demos = function () {
+            ClassicEditor
+                .create(document.querySelector('#SecondDescription'))
+                .then(editor => {
+                    console.log(editor);
+                })
+                .catch(error => {
+                    console.error(error);
+                });
+        }
+
+        return {
+            // public functions
+            init: function () {
+                demos();
+            }
+        };
+    }();
+
+
+    jQuery(document).ready(function () {
+        WorkBrandContentFirstDescription_Branding_Ckeditor.init();
+        WorkBrandContentSecondDescription_Branding_Ckeditor.init();
+    });
+</script>

@@ -1,0 +1,34 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="4974px" height="4408px" viewBox="0 0 4974 4408">
+<defs>
+<filter id="Filter_1" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceGraphic" stdDeviation="8.333333333333334,8.333333333333334" result="result1"/>
+
+<feColorMatrix in="result1" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.46 0" result="result2"/>
+
+<feColorMatrix in="result2" type="matrix" values="0 0 0 0 255 0 0 0 0 255 0 0 0 0 255 0 0 0 255 0" result="result3"/>
+
+<feComposite in2="result3" in="BackgroundImage" operator="in" result="result4"/>
+
+<feBlend mode="multiply" in2="result4" in="result2" result="result5"/>
+</filter>
+
+<g id="Tween_15_0_Layer0_0_FILL">
+<path fill="#000000" stroke="none" d="
+M -500 -100
+L -200 100 0 42.85 -500 -100
+M 0 42.85
+L 200 100 500 -100 0 42.85 Z"/>
+</g>
+</defs>
+
+<g enable-background="new">
+<g filter="url(#Filter_1)" transform="matrix( 1, 0, 0, 1, 0,0) ">
+<g transform="matrix( 0.939971923828125, 0.1976318359375, -0.1493072509765625, 0.710113525390625, 2684.85,2412.45) ">
+<g transform="matrix( 1, 0, 0, 1, 0,0) ">
+<use xlink:href="#Tween_15_0_Layer0_0_FILL"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

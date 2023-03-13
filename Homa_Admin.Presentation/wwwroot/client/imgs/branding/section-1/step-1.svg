@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166.61 185.03">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #f60;
+      }
+
+      .cls-3 {
+        fill-rule: evenodd;
+        stroke: #999;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-5 {
+        fill: #999;
+      }
+
+      .cls-2 {
+        font-family: Gotham-Bold, 'Gotham Bold';
+        font-size: 30px;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <polyline class="cls-3" points="104.56 .2 165.84 137.5 2.95 137.5 133.23 183.02 133.23 35.44"/>
+  <g>
+    <rect class="cls-1" x="66.11" y="109.69" width="20" height="10"/>
+    <rect class="cls-4" x="76.11" y="99.69" width="20" height="10"/>
+    <rect class="cls-4" x="86.11" y="89.69" width="20" height="10"/>
+    <rect class="cls-4" x="96.11" y="79.69" width="20" height="10"/>
+    <rect class="cls-4" x="106.11" y="69.69" width="20" height="10"/>
+    <path class="cls-5" d="m126.11,69.69v10h-10v10h-10v10h-10v10h-10v10h-20v-10h10v-10h10v-10h10v-10h10v-10h20m.5-.5h-21v10h-10v10h-10v10h-10v10h-10v11h21v-10h10v-10h10v-10h10v-10h10v-11h0Z"/>
+  </g>
+  <text class="cls-2" transform="translate(65.31 160.81)"><tspan x="0" y="0">Step </tspan><tspan x="62.76" y="0">1</tspan></text>
+</svg>

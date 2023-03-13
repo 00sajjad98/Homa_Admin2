@@ -1,0 +1,72 @@
+﻿@model AboutUs
+@{
+    ViewData["Title"] = "";
+}
+<div class="wrapper d-flex flex-column flex-row-fluid" id="kt_wrapper">
+    <div id="kt_header" style="" class="header align-items-stretch">
+        <partial name="_Navbar" />
+    </div>
+
+    <div class="d-flex flex-column flex-column-fluid" id="kt_content">
+
+        <div class="post d-flex flex-column-fluid" id="kt_post">
+            <div id="kt_content_container" class="container-xxl" style="max-width: 100%">
+
+                <div class="card card-flush">
+
+                    <div class="card-header align-items-center py-5 gap-2 gap-md-5 d-flex justify-content-between">
+                        <div>
+                            <h3>About us page</h3>
+                        </div>
+                        <div class="">
+                        </div>
+
+                    </div>
+
+                    <div class="card-body pt-0">
+                        <table class="table align-middle table-row-dashed fs-6 gy-5" id="kt_ecommerce_sales_table">
+                            <thead>
+                                <!--begin::Table row-->
+                                <tr class="text-center text-gray-400 fw-bolder fs-7 text-uppercase gs-0">
+                                    <th class="">Frist Pargraph</th>
+                                    <th class="">Second Paragraph</th>
+                                    <th class="">action</th>
+                                </tr>
+                                <!--end::Table row-->
+                            </thead>
+                            <tbody class="fw-bold text-gray-600">
+                                <tr>
+
+                                    <!--begin::Order ID=-->
+                                    <td data-kt-ecommerce-order-filter="order_id" class="text-center">
+                                        @Html.Raw(Model.FirstParagraph)
+                                    </td>
+                                    <!--end::Order ID=-->
+                                    <!--begin::Customer=-->
+                                    <td>
+                                        <div class="">
+                                            <!--end::Avatar-->
+                                            <div class="ms-5 text-center">
+                                                @Html.Raw( Model.SecondParagraph)
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <!--end::Customer=-->
+                                    <!--begin::Status=-->
+
+                                    <td class="text-end d-flex align-content-center justify-content-center">
+                                        <!--begin::Menu-->
+                                        <a onclick="ShowModal('Edit About us Content','Admin/AboutUs/Edit')" class="cursor-pointer"><i class="fas fa-pencil-alt text-warning" aria-hidden="true"></i></a>
+                                        <!--end::Menu-->
+                                    </td>
+                                    <!--end::Action=-->
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

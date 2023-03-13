@@ -1,0 +1,57 @@
+﻿@model List<CareersTab>
+@{
+    ViewData["Title"] = "CareersTab";
+}
+<div class="wrapper d-flex flex-column flex-row-fluid" id="kt_wrapper">
+    <div id="kt_header" style="" class="header align-items-stretch">
+        <partial name="_Navbar" />
+    </div>
+
+    <div class="content d-flex flex-column flex-column-fluid" id="kt_content">
+
+        <div class="post d-flex flex-column-fluid" id="kt_post">
+            <div id="kt_content_container" class="container-xxl" style="max-width: 100%">
+                <div class="card card-flush">
+                    <div class="card-header align-items-center py-5 gap-2 gap-md-5 d-flex justify-content-between">
+                        <div>
+                            <h3>Careers Tab page</h3>
+                        </div>
+                        <div class="">
+                            <a onclick="ShowModal('Create Careers Tab' , 'Admin/Careers/Tabs/Create')" class="btn btn-sm btn-primary" class="cursor-pointer">Create</a> <!--end::Add product-->
+                        </div>
+
+                    </div>
+
+                    <div class="card-body pt-0">
+                        <table class="table align-middle table-row-dashed fs-6 gy-5" id="kt_ecommerce_sales_table">
+                            <thead>
+                                <tr class="text-center text-gray-400 fw-bolder fs-7 text-uppercase gs-0">
+                                    <th class="">Careers Tab Title</th>
+                                    <th class="">action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="fw-bold text-gray-600">
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+
+                                        <td data-kt-ecommerce-order-filter="order_id" class="text-center">
+                                            @item.TabTitle
+                                        </td>
+
+                                        <td class="text-end d-flex align-content-center justify-content-center">
+                                            <a onclick="ShowModal('Edit Careers Tab Title','Admin/Careers/Tabs/Edit/@item.Id')" class="cursor-pointer mx-5"><i class="fas fa-pencil-alt text-warning" aria-hidden="true"></i></a>
+                                            <a onclick="ShowModal('Delete Careers Tab Title','Admin/Careers/Tabs/Delete/@item.Id')" class="cursor-pointer mx-5"><i class="fas fa-trash text-danger" aria-hidden="true"></i></a>
+                                        </td>
+
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

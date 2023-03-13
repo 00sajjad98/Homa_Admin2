@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="1919px" height="1199px" viewBox="0 0 1919 1199">
+<defs>
+<g id="Layer0_0_FILL">
+<path fill="#D44800" stroke="none" d="
+M 546.5 506.75
+L 563.5 497.35 328.85 497.5 546.5 506.75 Z"/>
+
+<path fill="#E24E00" stroke="none" d="
+M 671.6 519.85
+L 959.35 518.75 567.6 497.5 566.85 497.35 563.5 497.35 546.5 506.75 671.6 519.85 Z"/>
+
+<path fill="#DA4B00" stroke="none" d="
+M 1355.1 497.1
+L 1371.85 506.35 1591.5 497.1 1355.1 497.1 Z"/>
+
+<path fill="#E34E00" stroke="none" d="
+M 1371.85 506.5
+L 1371.85 506.35 1355.1 497.1 960.1 518.75 1247.85 519.6 1371.85 506.5 Z"/>
+</g>
+</defs>
+
+<g transform="matrix( 1, 0, 0, 1, 0,0) ">
+<use xlink:href="#Layer0_0_FILL"/>
+</g>
+</svg>

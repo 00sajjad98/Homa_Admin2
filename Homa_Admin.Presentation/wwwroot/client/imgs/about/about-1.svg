@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 303.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #8c3e02;
+      }
+
+      .cls-1, .cls-2 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #f60;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="FRAME_0" data-name="FRAME 0">
+      <path class="cls-1" d="m562.84,141.46l-284.84,105.71L320.31,0l243.64,127.39-1.11,14.06Z"/>
+      <path class="cls-2" d="m900,303.1L570.95,21.56,320.31,0l579.69,303.1Z"/>
+      <path class="cls-2" d="m278,247.16l12.49-72.94-125.76-31.78-88.23-2.29,201.51,107.01Z"/>
+      <polygon class="cls-1" points="0 200.66 76.49 140.15 113.74 159.94 0 200.66"/>
+    </g>
+  </g>
+</svg>

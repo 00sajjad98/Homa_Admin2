@@ -1,0 +1,12 @@
+﻿@model UserRoleViewModel
+
+<form style="display:flex;flex-direction:column;justify-content:center;align-items:center;" asp-action="DeleteRoles" asp-controller="Role">
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="DateCreated" />
+    <input type="hidden" asp-for="Name" />
+    <div class="swal2-icon swal2-warning swal2-icon-show" style="display: flex;">
+        <div class="swal2-icon-content">!</div>
+    </div>
+    <div class="swal2-html-container" id="swal2-html-container" style="display: block;">Are you sure you want to delete @Model.Name ?</div>
+    <button type="submit" class="swal2-confirm btn fw-bold btn-danger " aria-label="" style="display: inline-block;">Yes, delete!</button>
+</form>

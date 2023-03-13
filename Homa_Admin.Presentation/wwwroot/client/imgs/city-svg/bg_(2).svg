@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="1919px" height="1080px" viewBox="0 0 1919 1080">
+<defs>
+<g id="Layer0_0_FILL">
+<path fill="#FFFFFF" stroke="none" d="
+M 0 1042
+L 0 1079.1 1919.1 1079.1 178 1044.85 0.1 1041.75 0 1042 Z"/>
+</g>
+</defs>
+
+<g transform="matrix( 1, 0, 0, 1, 0.35,0.35) ">
+<use xlink:href="#Layer0_0_FILL"/>
+</g>
+</svg>

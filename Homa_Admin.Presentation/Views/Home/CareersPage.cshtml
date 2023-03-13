@@ -1,0 +1,547 @@
+﻿@model Careers
+
+@{
+    ViewData["Title"] = "Careers";
+    Layout = "~/Views/Shared/_ClientLayout.cshtml";
+    List<CareersTab> tabs = TempData["careersTabs"] as List<CareersTab>;
+    tabs = tabs.OrderBy(e => e.DateCreated).ToList();
+    var careersFirstTabContent = TempData["careersFirstTabContent"] as CareersFirstTabContent;
+}
+<link rel="stylesheet" href="~/client/css/main.homa.css">
+<body>
+
+    <partial name="_HeaderWhite" />
+    <main class="">
+
+        <div class="careers-whole-section my-150">
+
+
+            <div class="tabs-header work-tab-header contact-page-title justify-content-start d-flex">
+                <!-- <div class="page-title col-4"> -->
+
+                <div class="page-title">
+                    <h1 class="display-1">
+                        careers
+                    </h1>
+                </div>
+
+                <div class="header-brief-summary pl-3 pr-5">
+                    <p class="header-brief-text mb-0">
+                        @Model.CareersTitle
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="career-tabs my-5">
+                <ul class="nav nav-tabs career-list-wrapepr" role="tablist">
+
+                    @for (int i = 0; i < tabs.Count; i++)
+                    {
+                        <li class="career-lists nav-item">
+                            <a class="career-tab-link nav-link @((i==0)?"active":"")" data-bs-toggle="tab" role="tab" href="#@tabs[i].TabTitle.Replace(" ","-")">
+                                <h3>
+                                    @tabs[i].TabTitle
+                                </h3>
+                            </a>
+                        </li>
+
+                    }
+
+                </ul>
+            </div>
+
+            <div class="card contact-card mt-50">
+                <div class="card-body">
+
+                    <div class="tab-content graphic-designer-content">
+
+
+                        <div class="tab-pane graphic-designer-pane fade show active" role="tabpanel" id="@tabs[0].TabTitle.Replace(" " , "-")">
+                            <div class="job-summary mobile-job-summary">
+                                <p class="title-text mb-1">
+                                    job position:
+                                </p>
+
+                                <p class="meta-text fw-900">
+                                    @careersFirstTabContent.JobPosition
+                                </p>
+
+                                <p class="title-text mb-1">
+                                    time:
+                                </p>
+
+                                <p class="meta-text fw-900">
+                                    @careersFirstTabContent.Time
+                                </p>
+
+                                <p class="title-text mb-1">
+                                    salary:
+                                </p>
+
+                                <p class="meta-text fw-900">
+                                    @careersFirstTabContent.Salary
+                                </p>
+
+                                <p class="title-text mb-1">
+                                    date:
+                                </p>
+
+                                <p class="meta-text fw-900">
+                                    @careersFirstTabContent.Date
+                                </p>
+
+                                <p class="title-text mb-1">
+                                    location:
+                                </p>
+
+                                <p class="meta-text fw-900">
+                                    @careersFirstTabContent.Location
+                                </p>
+                            </div>
+                            <div class="d-flex graphic-designer-wrapper">
+                                <div class="left-side career-requirements">
+                                    <div class="job-summary desktop-job-summary">
+                                        <p class="title-text mb-1">
+                                            job position:
+                                        </p>
+
+                                        <p class="meta-text fw-900">
+                                            @careersFirstTabContent.JobPosition
+                                        </p>
+
+                                        <p class="title-text mb-1">
+                                            time:
+                                        </p>
+
+                                        <p class="meta-text fw-900">
+                                            @careersFirstTabContent.Time
+                                        </p>
+
+                                        <p class="title-text mb-1">
+                                            salary:
+                                        </p>
+
+                                        <p class="meta-text fw-900">
+                                            @careersFirstTabContent.Salary
+                                        </p>
+
+                                        <p class="title-text mb-1">
+                                            date:
+                                        </p>
+
+                                        <p class="meta-text fw-900">
+                                            @careersFirstTabContent.Date
+                                        </p>
+
+                                        <p class="title-text mb-1">
+                                            location:
+                                        </p>
+
+                                        <p class="meta-text fw-900">
+                                            @careersFirstTabContent.Location
+                                        </p>
+                                    </div>
+                                    <div class="brief-description my-5">
+                                        <p class="context text-justify">
+                                            @careersFirstTabContent.SecondDescription
+                                        </p>
+                                    </div>
+                                    <form class="submit-form" action="#" onsubmit="return false;">
+                                        <!-- <label class="form-label"></label> -->
+                                        <div class="required-inputs">
+                                            <input type="text" class="name-input form-control" placeholder="name" />
+                                        </div>
+
+                                        <div class="required-inputs">
+                                            <input type="text" class="name-input form-control" placeholder="family name" />
+                                        </div>
+
+                                        <div class="required-inputs">
+                                            <input type="tel" class="name-input form-control" placeholder="phone number" />
+                                        </div>
+
+                                        <div class="required-inputs">
+                                            <input type="email" class="name-input form-control email-input" placeholder="Email" />
+                                        </div>
+
+                                        <div>
+                                            <input type="url" class="name-input form-control link-input" placeholder="link" />
+                                        </div>
+
+                                        <div class="brief-description my-5">
+                                            <p class="context text-justify">
+                                                @careersFirstTabContent.ThirdDescription
+                                            </p>
+                                        </div>
+
+                                        <div class="required-inputs">
+                                            <div class="file-upload-wrapper">
+                                                <!-- <label class="label">
+                                                    <input type="file"/>
+                                                    <span>Select a file</span>
+                                                </label> -->
+                                                <label name="file-upload">
+                                                    <span class="btn">Browse File</span>
+                                                    <input class="form-control" name="file-upload" id="file-upload" type="file" onchange="changeColor()" oninput="changeColor()" />
+                                                    <script>
+                                                        const fileUploadInput = document.getElementById("file-upload");
+                                                        window.addEventListener("load", () => {
+                                                            (!fileUploadInput.value) ? fileUploadInput.style.color = "#a5a5a5" : fileUploadInput.style.color = "#6c757d"
+                                                        })
+                                                        const changeColor = () => {
+                                                            (!fileUploadInput.value) ? fileUploadInput.style.color = "#a5a5a5" : fileUploadInput.style.color = "#6c757d"
+                                                        }
+                                                    </script>
+                                                </label>
+                                            </div>
+                                        </div>
+
+                                        <textarea class="form-control form-text-area" rows="10" placeholder="Description"></textarea>
+
+                                        <div class="submit-btns-wrapper">
+                                            <!--
+                                            <input class="reset-form" type="submit" value="Reset Form">
+                                            <input class="apply-form" type="reset"  value="Apply"> -->
+
+                                            <button class="btn reset-form" onclick="resetAllForm(event)">
+                                                reset form
+                                            </button>
+                                            <button class="btn apply-form">
+                                                apply
+                                            </button>
+
+                                            <script>
+                                                const allInputs = document.querySelectorAll(".form-control");
+                                                const resetAllForm = (e) => {
+                                                    e.preventDefault()
+
+                                                    for (let i = 0; i < allInputs.length; i++) {
+                                                        allInputs[i].value = null;
+                                                    }
+
+
+                                                }
+                                            </script>
+
+                                        </div>
+                                    </form>
+
+
+
+
+                                </div>
+                                <div class="right-side career-description">
+                                    <div class="career-summary pr-5">
+                                        <p id="careerMainText">
+
+                                            @careersFirstTabContent.FirstDescription
+                                        </p>
+                                        <button class="more-less-btn" onclick="showWholeTxtCareer(this)">
+                                            More
+                                        </button>
+                                        <script>
+                                            const showWholeTxtCareer = (e) => {
+                                                const textBox = document.getElementById("careerMainText");
+                                                // textBox.style = "height: auto";
+                                                textBox.classList.toggle("show");
+                                                textBox.classList.add("active")
+                                                e.style = "display:none;";
+                                            };
+
+                                        </script>
+                                    </div>
+                                    <div class="img-wrapper">
+                                        <img src="~/client/imgs/career/person.svg">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="tab-pane project-manager-pane fade" role="tabpanel" id="@tabs[1].TabTitle.Replace(" ","-")">
+                            project-manager
+                        </div>
+                        <div class="tab-pane copywriter-pane fade" role="tabpanel" id="copywriter">
+                            copywriter
+                        </div>
+                    </div>
+
+
+                    <!-- <div class="contact-details">
+                        <ul class="list-unstyled">
+                            <li>
+                                <img src="public/imgs/contact/location.svg" />
+                                <p>No. 10, West Ordibehesht Alley, South Makooyipour St. Zafaraniyeh, Tehran IRAN</p>
+                            </li>
+
+                            <li>
+                                <img src="public/imgs/contact/phone.svg" />
+                                <p>021 2680 8600</p>
+                            </li>
+
+                            <li>
+                                <img src="public/imgs/contact/mail.svg" />
+                                <p>info@homa.agency</p>
+                            </li>
+
+                            <li>
+                                <img src="public/imgs/contact/instagram.svg" />
+                                <p>homa.agency</p>
+                            </li>
+
+                            <li>
+                                <img src="public/imgs/contact/linkedin.svg" />
+                                <p>homaagency</p>
+                            </li>
+
+
+                        </ul>
+                    </div>
+
+                    <div class="map-wrapper mt-150">
+                        <img src="/public/imgs/contact/map.png" class="map-img" />
+                    </div> -->
+
+
+                </div>
+            </div>
+
+        </div>
+
+
+    </main>
+    <footer class="main-footer">
+        <div class="footer-wrapper test-wrapper">
+            <div class="footer-highlight">
+            </div>
+            <div class="footer-box row justify-content-center">
+                <div class="footer-phrase-wrapper col-12">
+                    <div class="row col-12 justify-content-center">
+                        <div class="col-10 p-0">
+                            <div class="col-6 footer-phrase">
+                                <p class="footer-first mb-10"> <span class="bolder-text">homa</span> is a real and ambitious birds.</p>
+                                <p class="footer-second mb-10 d-none d-sm-block">
+                                    and the shadow of <span class="bolder-text">homa</span> is a myth if that
+                                </p>
+                                <p class="d-none d-sm-block">falls on someone,</p>
+                                <p class="footer-second-mobile d-block d-sm-none">
+                                    and the shadow of <span class="bolder-text">homa</span> is a myth if that falls on someone,
+                                </p>
+                                <p class="footer-third"> it rises to the top and sits at the throne. </p>
+                                <p>
+                                    from this myth we have made a reality along with creating a unique identity for the products and services of our companions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row row-cols-2 pl-0 col-10 footer-nav-wrapper">
+                    <div class="icon-row pr-0 row col-12">
+
+                        <!-- <div class="row row-cols-4 col-6 justify-content-end ml-auto mr-0">
+                            <ul class="list-unstyled d-flex align-items-end m-0 flex-row">
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="phone-img" src="~/client/imgs/footer/phone-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="mail-img" src="~/client/imgs/footer/mail-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="instagram-img" src="~/client/imgs/footer/instagram-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="linkedIn-img" src="~/client/imgs/footer/linkedIn-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                            </ul>
+                        </div> -->
+
+                    </div>
+                    <div class="row desktop-margin mt-30 col-12">
+                        <div class="left-footer row col-6 px-0">
+                            <!-- <div class="col-12"></div> -->
+                            <nav class="footer-nav col-12 px-0">
+                                <ul class="list-unstyled navbar-nav d-flex desktop-footer-nav flex-row row row-cols-2" style="padding: 0 15px; padding-right: 0;">
+                                    <li class="nav-item">
+                                        <a asp-action="Index" asp-controller="Home" class="nav-link">HOME</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="ContactUs" class="nav-link">CONTACT</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="CareersPage" class="nav-link active">CAREERS</a>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled navbar-nav mobile-footer-nav d-flex flex-row row row-cols-2" style="padding: 0 15px; padding-right: 0;">
+                                    <li class="nav-item">
+                                        <a asp-action="Index" asp-controller="Home" class="nav-link ">HOME</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a asp-action="ContactUs" class="nav-link">CONTACT</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a asp-action="CareersPage" class="nav-link active">CAREERS</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                            <!-- <nav class="footer-nav col-12">
+                                <ul class="list-unstyled navbar-nav flex-column col-4">
+                                    <li class="nav-item">
+                                        <a href="index.html" class="nav-link">HOME</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                            <nav class="footer-nav col-6">
+                                <ul class="list-unstyled navbar-nav flex-column">
+                                    <li class="nav-item">
+                                        <a href="works-by-brands.html" class="nav-link active">WORKS by Brands</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="works-by-items.html" class="nav-link">WORKS by Items</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="branding.html" class="nav-link">BRANDING</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                            <nav class="footer-nav col-6">
+                                <ul class="list-unstyled navbar-nav flex-column">
+                                    <li class="nav-item">
+                                        <a href="about.html" class="nav-link">ABOUT</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="contact.html" class="nav-link">CONTACT</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#" class="nav-link">CAREER</a>
+                                    </li>
+                                </ul>
+                            </nav> -->
+                        </div>
+
+                        <div class="right-footer col-6 d-flex flex-column justify-content-end align-items-end">
+
+                            <ul class="list-unstyled d-flex align-items-end m-0 flex-row">
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="phone-img" src="~/client/imgs/footer/phone-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="mail-img" src="~/client/imgs/footer/mail-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="instagram-img" src="~/client/imgs/footer/instagram-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                                <li class="icon-lists">
+                                    <a href="#" class="nav-link p-0">
+                                        <img class="linkedIn-img" src="~/client/imgs/footer/linkedIn-homa.svg" width="50" />
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <div class="address-info">
+                                <p> No. 10, West Ordibehesht </p>
+                                <p> Alley South Makooyipour St. </p>
+                                <p> Zafaraniyeh, Tehran IRAN </p>
+                                <p class="phone-info">
+
+                                    <span>
+                                        +98
+                                    </span>
+                                    <span>
+                                        21
+                                    </span>
+                                    <span>
+                                        26
+                                    </span>
+                                    <span>
+                                        80
+                                    </span>
+                                    <span>
+                                        8600
+                                    </span>
+
+                                </p>
+                            </div>
+                            <!-- <div class="phone-info">
+
+                            </div> -->
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+            <div class="last-line pl-1 col-12">
+                <div class="row col-12 justify-content-center">
+                    <div class="col-10 row px-0">
+                        <div class="p-0">
+                            <p class="copy-right-text position-relative">
+                                <span class="copy-right-symbol">&copy; 2006-2022</span>
+                                Homa Branding Agency. All rights reserved.
+                                <!-- <div class=" line-wrapper ">
+
+                                </div> -->
+                            </p>
+                        </div>
+                        <!-- <div class="col-6 p-0 line-wrapper ">
+
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+    <script src="~/client/js/homa-js.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap-datepicker.js"></script>
+    <script src="~/client/js/vendor/bootstrap-notify.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap-tagsinput.min.js"></script>
+    <script src="~/client/js/vendor/bootstrap.bundle.min.js"></script>
+</body>
+
+
+

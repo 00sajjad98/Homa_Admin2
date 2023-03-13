@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="102px" height="64px" viewBox="0 0 102 64">
+<defs>
+<g id="Tween_24_0_Layer0_0_FILL">
+<path fill="#FF6600" stroke="none" d="
+M 50 41.65
+L 60 50 100 0 50 41.65 Z"/>
+</g>
+
+<g id="Tween_23_0_Layer0_0_FILL">
+<path fill="#FF6600" stroke="none" d="
+M 0 0
+L 10 12.45 20 0 0 0 Z"/>
+</g>
+
+<g id="Tween_22_0_Layer0_0_FILL">
+<path fill="#FF6600" stroke="none" d="
+M 50 41.65
+L 60 50 100 0 50 41.65 Z"/>
+</g>
+</defs>
+
+<g transform="matrix( 0.89996337890625, 0, 0, 1, 73.55,25.75) ">
+<g transform="matrix( 1, 0, 0, 1, -75,-25) ">
+<use xlink:href="#Tween_24_0_Layer0_0_FILL"/>
+</g>
+</g>
+
+<g transform="matrix( 0.89996337890625, 0, 0, 1, 50.95,56.95) ">
+<g transform="matrix( 1, 0, 0, 1, -10,-6.2) ">
+<use xlink:href="#Tween_23_0_Layer0_0_FILL"/>
+</g>
+</g>
+
+<g transform="matrix( 0.89996337890625, 0, 0, 1, 28.55,25.75) ">
+<g transform="matrix( -1, 0, 0, 1, 75,-25) ">
+<use xlink:href="#Tween_22_0_Layer0_0_FILL"/>
+</g>
+</g>
+</svg>

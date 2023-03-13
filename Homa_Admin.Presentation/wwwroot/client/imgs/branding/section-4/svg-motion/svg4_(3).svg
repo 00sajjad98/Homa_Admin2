@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="none" x="0px" y="0px" width="1470px" height="650px" viewBox="0 0 1470 650">
+<defs>
+<g id="Layer0_0_FILL">
+<path fill="#3D0C00" stroke="none" d="
+M 895.35 838.1
+L 895.5 798.85 893.25 795.1 893.1 834 895.35 838.1 Z"/>
+
+<path fill="#9A3100" stroke="none" d="
+M 935.25 798.5
+L 932.35 794.25 893.1 794.6 893.25 795.1 895.5 798.85 935.25 798.5 Z"/>
+
+<path fill="#FF7B00" stroke="none" d="
+M 935.35 838.25
+L 935.25 798.5 895.5 798.85 895.35 838.1 895.5 838.6 935.35 838.25 Z"/>
+</g>
+
+<g id="Layer0_1_FILL">
+<path fill="#000000" fill-opacity="0.11372549019607843" stroke="none" d="
+M 893.1 795.5
+L 893.1 827.1 870.1 827.6
+Q 872 832.25 872.85 832.5
+L 895.6 838.5 895.6 798.85
+Q 894.1 795.25 893.1 795.5 Z"/>
+</g>
+</defs>
+
+<g transform="matrix( 1, 0, 0, 1, -147.8,-223.35) ">
+<use xlink:href="#Layer0_0_FILL"/>
+</g>
+
+<g transform="matrix( 1, 0, 0, 1, -147.8,-223.35) ">
+<use xlink:href="#Layer0_1_FILL"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+﻿<script>
+     var message =@((TempData["alert"]is not null)?Html.Raw(TempData["alert"]):null);
+    if (message != null) {
+        swal.fire({
+            text: message.text,
+            title: message.title,
+            icon: message.sweetAlertIcon.toString()
+    });
+    }
+</script>

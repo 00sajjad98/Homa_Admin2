@@ -1,0 +1,68 @@
+﻿@model List<WorkByItem>
+@{
+    ViewData["Title"] = "WorkByItem";
+}
+
+<div class="wrapper d-flex flex-column flex-row-fluid" id="kt_wrapper">
+    <div id="kt_header" style="" class="header align-items-stretch">
+        <partial name="_Navbar" />
+    </div>
+
+    <div class="content d-flex flex-column flex-column-fluid" id="kt_content">
+
+        <div class="post d-flex flex-column-fluid" id="kt_post">
+            <div id="kt_content_container" class="container-xxl" style="max-width: 100%">
+                <div class="card card-flush">
+                    <div class="card-header align-items-center py-5 gap-2 gap-md-5 d-flex justify-content-between">
+                        <div>
+                            <h3>Work By Item page</h3>
+                        </div>
+                        <div class="">
+
+                            <!--begin::Add product-->
+                            <a onclick="ShowModal('Create Item' , 'Admin/WorkByItem/Create')" class="btn btn-sm btn-primary" class="cursor-pointer">Create</a>											<!--end::Add product-->
+                        </div>
+
+                        <!--end::Card toolbar-->
+                    </div>
+                    <div class="card-body pt-0">
+                        <table class="table align-middle table-row-dashed fs-6 gy-5" id="kt_ecommerce_sales_table">
+                            <thead>
+                                <tr class="text-center text-gray-400 fw-bolder fs-7 text-uppercase gs-0">
+                                    <th class="">Item Name</th>
+                                    <th class="">action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="fw-bold text-gray-600">
+                                @if (Model is not null)
+                                {
+                                    @foreach (var item in Model)
+                                    {
+                                        <tr>
+                                            <td data-kt-ecommerce-order-filter="order_id" class="text-center">
+                                                @item.ItemName
+                                            </td>
+
+                                            <td class="text-end d-flex align-content-center justify-content-center">
+                                                <a onclick="ShowModal('Edit Item','Admin/WorkByItem/Edit/@item.Id')" class="cursor-pointer mx-3"><i class="fas fa-pencil-alt text-warning" aria-hidden="true"></i></a>
+                                                <a onclick="ShowModal('Delete Item','Admin/WorkByItem/Delete/@item.Id')" class="cursor-pointer mx-3"><i class="fas fa-trash text-danger" aria-hidden="true"></i></a>
+                                            </td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td>Not Found Any Data ....</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
