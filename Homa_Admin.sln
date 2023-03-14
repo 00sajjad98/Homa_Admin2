@@ -3,7 +3,37 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.4.33403.182
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homa_Admin.Services", "Homa_Admin.Services\Homa_Admin.Services.csproj", "{E32E7BA4-083B-4DF1-990E-A3D508159F8F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homa_Admin.Presentation", "Homa_Admin.Presentation\Homa_Admin.Presentation.csproj", "{33419D14-9C00-490E-9CA1-6864296C4208}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homa_Admin.Infrastructure", "Homa_Admin.Infrastructure\Homa_Admin.Infrastructure.csproj", "{6139A905-DA11-4970-B9DF-173E5A8F7568}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homa_Admin.Domain", "Homa_Admin.Domain\Homa_Admin.Domain.csproj", "{316AC680-81A6-4F97-A0E5-AA8E2443B40A}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E32E7BA4-083B-4DF1-990E-A3D508159F8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E32E7BA4-083B-4DF1-990E-A3D508159F8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E32E7BA4-083B-4DF1-990E-A3D508159F8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E32E7BA4-083B-4DF1-990E-A3D508159F8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33419D14-9C00-490E-9CA1-6864296C4208}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33419D14-9C00-490E-9CA1-6864296C4208}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33419D14-9C00-490E-9CA1-6864296C4208}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33419D14-9C00-490E-9CA1-6864296C4208}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6139A905-DA11-4970-B9DF-173E5A8F7568}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6139A905-DA11-4970-B9DF-173E5A8F7568}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6139A905-DA11-4970-B9DF-173E5A8F7568}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6139A905-DA11-4970-B9DF-173E5A8F7568}.Release|Any CPU.Build.0 = Release|Any CPU
+		{316AC680-81A6-4F97-A0E5-AA8E2443B40A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{316AC680-81A6-4F97-A0E5-AA8E2443B40A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{316AC680-81A6-4F97-A0E5-AA8E2443B40A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{316AC680-81A6-4F97-A0E5-AA8E2443B40A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
