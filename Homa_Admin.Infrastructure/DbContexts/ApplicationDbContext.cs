@@ -20,7 +20,8 @@ namespace Homa_Admin.Infrastructure.DbContexts
         public virtual DbSet<WorkBrand> WorkBrands { get; set; }
         public virtual DbSet<WorkBrandContent> WorkBrandContents { get; set; }
         public virtual DbSet<WorkByItem> WorkByItems { get; set; }
-        public virtual DbSet<IndexModel> IndexModels { get; set; }
+        public virtual DbSet<IndexModel> IndexPageModels { get; set; }
+        public virtual DbSet<HomeModel> HomeModel{ get; set; }
 
         #endregion
     }

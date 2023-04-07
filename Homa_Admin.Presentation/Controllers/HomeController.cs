@@ -37,7 +37,8 @@ namespace Homa_Admin.Presentation.Controllers
 
         public async Task<IActionResult> Index()
         {
-            return View(await _indexModelRepository.GetAllEntitiesAsync());
+            var models = await _indexModelRepository.GetAllEntitiesByConditionAsync(e=>e.IsHide==false);
+            return View(models);
         }
 
         #region About Us

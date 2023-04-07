@@ -367,6 +367,57 @@ namespace Homa_Admin.Infrastructure.Migrations
                     b.ToTable("CareersTabs");
                 });
 
+            modelBuilder.Entity("Homa_Admin.Domain.Models.HomeModel", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("CreatedDataBy")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<DateTime>("DateCreated")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("DateModified")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("DateOfHiding")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("FifthExtraProperty")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("FirstExtraProperty")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("FourthExtraProperty")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool>("IsHide")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("ModifiedDataBy")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("SecondExtraProperty")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ThirdExtraProperty")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("URLVideo")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("HomeModel");
+                });
+
             modelBuilder.Entity("Homa_Admin.Domain.Models.IndexModel", b =>
                 {
                     b.Property<string>("Id")
@@ -415,7 +466,7 @@ namespace Homa_Admin.Infrastructure.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("IndexModels");
+                    b.ToTable("IndexPageModels");
                 });
 
             modelBuilder.Entity("Homa_Admin.Domain.Models.WorkBrand", b =>

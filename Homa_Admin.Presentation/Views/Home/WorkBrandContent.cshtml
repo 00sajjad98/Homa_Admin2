@@ -174,7 +174,7 @@
                                 </p>
 
                                 <p class="meta-text fw-900">
-                                    @Model.StartCooperation.Date to @Model.EndCooperation
+                                    @Model.StartCooperation to @Model.EndCooperation
                                 </p>
 
                             </div>
@@ -191,7 +191,7 @@
                         </div>
 
                         <div class="brand-img">
-                            <img src="~/img/WorkBrandContent/ThumbnailPhoto/@Model.ImageName" />
+                            <img src="~/img/Brands/ThumbnailPhoto/@Model.ImageName" alt="@Model.ImageDescription" />
                         </div>
 
 
@@ -200,7 +200,7 @@
 
                     <div class="brand-summary col-8 pr-0">
                         <p id="mainText">
-                            @Html.Raw(Model.BrandDescription)
+                            @Model.BrandDescription
                         </p>
                         <button class="more-less-btn" onclick="showWholeTxt(this)">
                             More
@@ -213,90 +213,159 @@
             <section class="mb-50">
                 <div class="brand-container pt-100">
 
+
                     @foreach (var item in contents)
                     {
 
-
                         <div class="card position-relative">
-                            @if (string.IsNullOrEmpty(item.Title) == false)
-                            {
-                                <div class="margin-text-wrapper">
-                                    <p class="margin-text">
+                            <div class="margin-text-wrapper">
+                                <p class="margin-text">
+                                    @if (string.IsNullOrEmpty(item.Title) == false)
+                                    {
                                         @item.Title
-                                    </p>
-                                </div>
-                            }
+                                    }
+                                </p>
+                            </div>
                             <div class="card-body">
                                 <!-- <div class="container"> -->
                                 <div class="mt-100">
 
                                     <div class="brand-section">
 
-                                        @if (string.IsNullOrEmpty(item.YearNumber) == false)
-                                        {
-                                            <div class="brand-img-wrapper col-12">
+                                        <div class="brand-img-wrapper col-12 col-md-6">
 
-                                                <div class="brand-date-wrapper">
-                                                    <p class="brand-date">@item.YearNumber</p>
-                                                </div>
-
-                                                @*     <img src="~/client/imgs/work-page/omdone2.svg" />*@
-
+                                            <div class="brand-date-wrapper">
+                                                <p class="brand-date">
+                                                    @if (string.IsNullOrEmpty(item.YearNumber) == false)
+                                                    {
+                                                        @item.YearNumber
+                                                    }
+                                                </p>
                                             </div>
-                                        }
 
-                                        @if (string.IsNullOrEmpty(item.FirstDescription) == false)
-                                        {
-                                            <div class=" col-12 col-md-6">
+                                            @if (string.IsNullOrEmpty(item.FirstDescription) == false)
+                                            {
+                                                <p>
                                                     @Html.Raw(item.FirstDescription)
-                                            </div>
-                                        }
+                                                </p>
+                                            }
+                                            else if (string.IsNullOrEmpty(item.FirstImageName) == false)
+                                            {
+                                                <img src="~/img/WorkBrandContent/MainPhoto/@item.FirstImageName" style="width:300px; height: 300px" />
 
-                                        @if (string.IsNullOrEmpty(item.FirstVideoUrl) == false)
-                                        {
-                                            <div class="brand-video-wrapper col-12 col-md-6">
-                                                <video src="@item.FirstVideoUrl"></video>
-                                            </div>
-                                        }
-
-                                        @if (string.IsNullOrEmpty(item.FirstImageName) == false)
-                                        {
-                                            <div class="brand-schema-wrapper d-flex justify-content-center col-12 col-md-6">
-                                                <img src="~/img/WorkBrandContent/MainPhoto/@item.FirstImageName" />
-                                            </div>
-                                        }
-
-                                        @if (string.IsNullOrEmpty(item.SecondDescription) == false)
-                                        {
-                                            <div class=" col-12 col-md-6">
+                                            }
+                                            else
+                                            {
+                                                <iframe src="https://www.aparat.com/video/video/embed/videohash/IJN5G/vt/frame" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+                                            }
+                                        </div>
+                                        <div class="brand-img-wrapper2 col-12 col-md-6">
+                                            @if (string.IsNullOrEmpty(item.SecondDescription) == false)
+                                            {
+                                                <p>
                                                     @Html.Raw(item.SecondDescription)
-                                            </div>
-                                        }
+                                                </p>
+                                            }
+                                            else if (string.IsNullOrEmpty(item.SecondImageName) == false)
+                                            {
+                                                <img src="~/img/WorkBrandContent/MainPhoto/@item.SecondImageName" style="width:300px; height: 300px" />
 
-                                        @if (string.IsNullOrEmpty(item.SecondVideoUrl) == false)
-                                        {
-                                            <div class="brand-video-wrapper col-12 col-md-6">
-                                                <video src="@item.SecondVideoUrl"></video>
-                                            </div>
-                                        }
-
-                                        @if (string.IsNullOrEmpty(item.SecondImageName) == false)
-                                        {
-                                            <div class="brand-schema-wrapper d-flex justify-content-center col-12 col-md-6">
-                                                <img src="~/img/WorkBrandContent/MainPhoto/@item.SecondImageName" />
-                                            </div>
-                                        }
-
+                                            }
+                                            else
+                                            {
+                                                <iframe src="https://www.aparat.com/video/video/embed/videohash/IJN5G/vt/frame" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+                                            }
+                                        </div>
 
                                     </div>
 
                                 </div>
 
                             </div>
-
                         </div>
 
                     }
+
+                    <div class="card position-relative">
+
+                        <div class="card-body">
+                            <div class="brand-schema align-items-center d-flex mb-150">
+
+                                <div class="brand-text-wrapper desktop-brand-text-wrapper col-12 col-md-6">
+                                    <p>
+                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad odio rerum, mollitia quae excepturi impedit facilis ex fuga accusantium in cupiditate, esse autem ipsum eaque quas dicta hic repudiandae quibusdam? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos et a eligendi dolor aperiam porro repellendus aut neque ipsum eaque sed soluta rerum quos, ducimus aspernatur reiciendis consequatur quam. Delectus. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam accusantium quos voluptate saepe odit quibusdam! Maxime corporis ea eum dicta quas, laboriosam est laudantium illum ipsum, non, doloremque magnam? Aliquam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Error recusandae distinctio nam, ipsam, illum rerum, odio praesentium asperiores sequi tempora reiciendis a et necessitatibus dolore quis nisi deserunt est enim? Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse corrupti omnis rerum ducimus libero! Numquam quod eos asperiores voluptate obcaecati adipisci repellat temporibus ducimus incidunt illum quae, modi natus ipsum!
+                                    </p>
+                                </div>
+
+                                <div class="brand-schema-wrapper d-flex justify-content-center col-12 col-md-6">
+                                    <img src="~/public/imgs/work-page/omdone-schema.svg" />
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card position-relative">
+                        <div class="margin-text-wrapper">
+                            <p class="margin-text">
+                                Stationery
+                            </p>
+                        </div>
+                        <div class="card-body">
+                            <!-- <div class="container"> -->
+                            <div class="mb-150">
+
+                                <div class="brand-new-section">
+
+
+                                    <div class="brand-img-wrapper col-12 col-md-6">
+
+                                        <div class="brand-date-wrapper">
+                                            <p class="brand-date">2019</p>
+                                        </div>
+
+                                        <img src="~/public/imgs/work-page/omdone-catalogue.svg" />
+
+                                    </div>
+
+
+                                    <div class="brand-img-wrapper2 col-12 col-md-6">
+                                        <iframe src="https://www.aparat.com/video/video/embed/videohash/IJN5G/vt/frame" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+                                    </div>
+
+
+                                </div>
+
+
+
+                            </div>
+
+
+
+                        </div>
+
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="brand-schema align-items-center d-flex">
+
+                                    <div class="brand-schema-wrapper d-flex justify-content-center col-12 col-md-6">
+                                        <img src="~/public/imgs/work-page/omdone-card.svg " />
+                                    </div>
+
+                                    <div class="brand-text-wrappercol-12 col-md-6">
+                                        <p>
+                                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad odio rerum, mollitia quae excepturi impedit facilis ex fuga accusantium in cupiditate, esse autem ipsum eaque quas dicta hic repudiandae quibusdam? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos et a eligendi dolor aperiam porro repellendus aut neque ipsum eaque sed soluta rerum quos, ducimus aspernatur reiciendis consequatur quam. Delectus. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam accusantium quos voluptate saepe odit quibusdam! Maxime corporis ea eum dicta quas, laboriosam est laudantium illum ipsum, non, doloremque magnam? Aliquam? Lorem ipsum dolor sit amet consectetur adipisicing elit. Error recusandae distinctio nam, ipsam, illum rerum, odio praesentium asperiores sequi tempora reiciendis a et necessitatibus dolore quis nisi deserunt est enim? Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse corrupti omnis rerum ducimus libero! Numquam quod eos asperiores voluptate obcaecati adipisci repellat temporibus ducimus incidunt illum quae, modi natus ipsum!
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
 
 
                 </div>
@@ -310,21 +379,20 @@
 
                     <div class="previous-arrow-wrapper">
                         <a class="d-flex" href="works.html">
-                            <img class="previous-arrow mr-3" src="~/client/imgs/work-page/page-arrow2.svg" />
-                            <img class="brand-icon" src="~/client/imgs/work-page/mehr2.svg" />
+                            <img class="previous-arrow mr-3" src="~/public/imgs/work-page/page-arrow2.svg" />
+                            <img class="brand-icon" src="~/public/imgs/work-page/mehr2.svg" />
                         </a>
                     </div>
 
                     <div class="next-arrow-wrapper">
                         <a class="d-flex" href="works.html">
-                            <img class="brand-icon" src="~/client/imgs/work-page/rhc2.svg" />
-                            <img class="next-arrow ml-3" src="~/client/imgs/work-page/page-arrow2.svg" />
+                            <img class="brand-icon" src="~/public/imgs/work-page/rhc2.svg" />
+                            <img class="next-arrow ml-3" src="~/public/imgs/work-page/page-arrow2.svg" />
                         </a>
                     </div>
 
                 </div>
             </section>
-
 
 
         </div>
