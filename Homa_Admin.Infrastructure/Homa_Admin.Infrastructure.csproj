@@ -25,4 +25,8 @@
     <ProjectReference Include="..\Homa_Admin.Domain\Homa_Admin.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Migrations\" />
+  </ItemGroup>
+
 </Project>

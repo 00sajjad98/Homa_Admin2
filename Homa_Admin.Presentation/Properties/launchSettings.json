@@ -4,7 +4,7 @@
     "anonymousAuthentication": true,
     "iisExpress": {
       "applicationUrl": "http://localhost:13003",
-      "sslPort": 44394
+      //"sslPort": 44394
     }
   },
   "profiles": {
