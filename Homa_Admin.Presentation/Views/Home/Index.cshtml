@@ -3,7 +3,7 @@
     ViewData["Title"] = "Homa Agency";
     Layout = "~/Views/Shared/_ClientLayout.cshtml";
     string firstURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
-    string secondURL = "https:unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+    //string secondURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
 }
 
 <link rel="stylesheet" href="~/client/css/main.homa.css">
@@ -14,11 +14,14 @@
 <link rel="preload" href="/public/js/works-shadow-image.js" as="script"> -->
 <script src="@firstURL"></script>
 @*<link rel="preload" as="script" href="@secondURL" />*@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.11.0/lottie.min.js"></script>
 
 
 <body>
     <div class="lottie-file-wrapper">
-        <lottie-player class="lotti-file" id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <div id="lotti-file"></div>
+
+        @*<lottie-player class="lotti-file" id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>*@
     </div>
     <section id="preloader-wrapper" class="d-grid">
         <div class="preloader-container m-auto w-100 d-flex align-items-center justify-content-evenly">
@@ -70,7 +73,7 @@
 
     <div class="whole-home-page">
         <header class="main-header">
-            <nav class="main-navbar navbar contact-header-navbar">
+            <nav class="main-navbar navbar">
                 <div class="navbar-wrapper">
                     <ul class="navbar-nav">
 
@@ -825,7 +828,7 @@
                     <div class="whole-phrases-wrapper">
 
                         <!-- <div class="phrases-wrap" style="width: 80%; margin: 0 auto; min-height: 620px;"> -->
-                        <div class="phrases-wrap" style="width: 80%; margin: 0 auto; min-height: 700px;">
+                        <div class="phrases-wrap phrases-wrap-final" style="width: 80%; margin: 0 auto; min-height: 700px;">
                             <div class="phrases first-line">
                                 <p class="first-text">
                                     <span class="d-flex">
@@ -1507,9 +1510,9 @@
         <div id="progress"></div>
     </div> -->
 
-    <script src="@secondURL"></script>
+    @*<script src="@secondURL"></script>*@
 
-
+    <script src="~/client/imgs/preloader/homa-loading.js"></script>
     <script>
 
         class Preloader {
@@ -1547,7 +1550,7 @@
                     ...document.querySelectorAll('link[rel="stylesheet"]'),
                     ...document.querySelectorAll('link[rel="preload"]'),
                     ...document.querySelectorAll('svg'),
-                    ...document.querySelectorAll('lottie-palyer')
+                    ...document.querySelectorAll('lotti-file')
                 ];
                 this.#length = this.#elements.length + numOfAjaxRequests;
 

@@ -45,38 +45,38 @@ html {
 
 @font-face {
     font-family: Aktive;
-    src: url("/public/font/homa-fonts/AktivGroteskVF_Trial_WghtWdth.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/AktivGroteskVF_Trial_WghtWdth.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Yekan;
-    src: url("/public/font/homa-fonts/B\ Yekan.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/B\ Yekan.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Gotham;
-    src: url("/public/font/homa-fonts/GothamLight.ttf") format("truetype"), url("/public/font/homa-fonts/GothamBook.ttf") format("truetype"), url("/public/font/homa-fonts/GothamLightItalic.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/GothamLight.ttf") format("truetype"), url("/public/font/homa-fonts/GothamBook.ttf") format("truetype"), url("/public/font/homa-fonts/GothamLightItalic.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Gotham;
     font-weight: 700;
-    src: url("/public/font/homa-fonts/GothamBold.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/GothamBold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Gothic;
-    src: url("/public/font/homa-fonts/GOTHIC.ttf") format("truetype"), url("/public/font/homa-fonts/GOTHICB.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/GOTHIC.ttf") format("truetype"), url("/public/font/homa-fonts/GOTHICB.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Helvetica;
-    src: url("/public/font/homa-fonts/Helvetica\ Neu\ Bold.ttf") format("truetype");
+    src: url("/client/font/homa-fonts/Helvetica\ Neu\ Bold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: Myriad;
-    src: url("/public/font/homa-fonts/MyriadPro-Regular.otf") format("truetype");
+    src: url("/client/font/homa-fonts/MyriadPro-Regular.otf") format("truetype");
 }
 
 :root {
@@ -1047,7 +1047,7 @@ div.third-section {
 }
 
 .scroll-icon-wrapper .mouse-wrapper {
-    background-image: url("/public/imgs/scroll-section/mouse.png");
+    background-image: url("/client/imgs/scroll-section/mouse.png");
     background-size: 100%;
     height: 60px;
     width: 40px;
@@ -2542,7 +2542,9 @@ div.whole-phrases-wrapper {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100%;
+    /*height: 100%;*/
+    /*height:95%;*/
+    height:96%;
     top: 56%;
     transform: translateY(-50%);
 }

@@ -452,10 +452,12 @@
     <script src="~/client/js/test.js"></script>
 </body>*@
 <link rel="stylesheet" href="~/client/css/main.homa.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.11.0/lottie.min.js"></script>
 <script src="@firstURL"></script>
 <body class="branding-body">
-    <div class="lottie-file-wrapper">
-        <lottie-player id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
+    <div id="lottie-animation-wrapper" class="lottie-file-wrapper">
+        <div id="lotti-file"></div>
+        @*<lottie-player id="lotti-file" src="~/client/imgs/preloader/homa-laoding.json" background="transparent" speed="1" loop autoplay></lottie-player>*@
     </div>
     <section id="preloader-wrapper" class="d-grid branding-preloader-wrapper">
         <div class="preloader-container branding-preloader-container m-auto w-100 d-flex align-items-center justify-content-evenly">
@@ -1140,7 +1142,7 @@
             </div>
         </div>
     </footer>
-
+    <script src="~/client/imgs/preloader/homa-loading.js"></script>
     <script src="~/client/js/JavaScript.js"></script>
     <script>
 
@@ -1180,7 +1182,7 @@
                     ...document.querySelectorAll('link[rel="stylesheet"]'),
                     ...document.querySelectorAll('link[rel="preload"]'),
                     ...document.querySelectorAll('svg'),
-                    ...document.querySelectorAll('lottie-palyer'),
+                    ...document.querySelectorAll('lotti-file'),
                     ...document.querySelectorAll('div'),
                     ...document.querySelectorAll('section'),
                     ...document.querySelectorAll('p'),

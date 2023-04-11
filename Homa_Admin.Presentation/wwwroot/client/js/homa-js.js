@@ -91,6 +91,16 @@ const MoveToSec5 = () => {
 }
 
 
+// const textBox = document.getElementById("mainText");
+// const showMoreBtn = document.getElementById("mainText-show-more");
+// console.log(textBox.clientHeight);
+// if(textBox.clientHeight >= 181) {
+//   showMoreBtn.classList.add("test")
+// }
+// else {
+//   showMoreBtn.classList.remove("test")
+// }
+
 
 window.addEventListener("load", () => {
     // window.scrollTo(0, 0);
@@ -132,6 +142,9 @@ window.addEventListener("load", () => {
 
 
 });
+
+
+
 
 const showWholeTxt = (e) => {
     const textBox = document.getElementById("mainText");
@@ -176,6 +189,7 @@ window.addEventListener("scroll", () => {
         mainNavbar.classList.add("go-fucking-top");
     }
 
+
     if (wholeWorksWrapper) {
         if (previousIndex > currentIndex) {
             wholeWorksWrapper.style = `overflow: hidden`;
@@ -185,7 +199,25 @@ window.addEventListener("scroll", () => {
         previousIndex = currentIndex;
     }
 
+
     previousIndex = currentIndex;
+});
+
+var previousPhraseIndex = window.scrollY;
+
+window.addEventListener("scroll", () => {
+    var currentPharseIndex = window.scrollY;
+    const wholeFinalPhraseWrapper = document.querySelector(".whole-phrases-wrapper");
+
+
+    if (wholeFinalPhraseWrapper) {
+        if (previousPhraseIndex > currentPharseIndex) {
+            wholeFinalPhraseWrapper.style = `overflow: hidden`;
+        } else {
+            wholeFinalPhraseWrapper.style = `overflow: visible`;
+        }
+        previousPhraseIndex = currentPharseIndex;
+    }
 });
 
 // Whole Words
@@ -513,7 +545,8 @@ window.addEventListener("scroll", () => {
     const otherClientsLink = document.querySelector(".others-link");
     const otherClientsLinkWrapper = document.querySelector(".others-wrapper");
     const clientsArrow = document.querySelector(".client-arrow");
-    const wholeLastPhrases = document.querySelector(".whole-phrases-wrapper");
+    // const wholeLastPhrases = document.querySelector(".whole-phrases-wrapper");
+    const wholeLastPhrases = document.querySelector(".phrases-wrap-final");
     const mainFooter = document.querySelector(".scroll-page-footer");
     const worksContainer = document.querySelectorAll(".works-container");
 
@@ -3354,7 +3387,8 @@ window.addEventListener("scroll", () => {
             mainFooter.style.transform = `translateY(100%)`
             wholeLastPhrases.style.transition = `all 2s 0 linear`;
             mainFooter.style.transition = `all 2s 0 linear`;
-            wholeLastPhrases.style.transform = `translateY(-50%)`;
+            // wholeLastPhrases.style.transform = `translateY(-50%)`;
+            wholeLastPhrases.style.transform = `translateY(0%)`;
             wholeLastPhrases.style.transition = `all 2s 0 linear`;
             indicatorsWrapper.style.transform = `translateY(0%)`;
             indicatorsWrapper.style.transition = `all 2s 0 linear`;
