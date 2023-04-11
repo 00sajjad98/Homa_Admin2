@@ -3,7 +3,7 @@
     ViewData["Title"] = "Homa Agency";
     Layout = "~/Views/Shared/_ClientLayout.cshtml";
     string firstURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
-    string secondURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+    string secondURL = "https:unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
 }
 
 <link rel="stylesheet" href="~/client/css/main.homa.css">
@@ -13,12 +13,12 @@
 <link rel="preload" href="/public/js/homa-city.js" as="script">
 <link rel="preload" href="/public/js/works-shadow-image.js" as="script"> -->
 <script src="@firstURL"></script>
-<link rel="preload" as="script" href="@secondURL" />
+@*<link rel="preload" as="script" href="@secondURL" />*@
 
 
 <body>
     <div class="lottie-file-wrapper">
-        <lottie-player id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <lottie-player class="lotti-file" id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
     </div>
     <section id="preloader-wrapper" class="d-grid">
         <div class="preloader-container m-auto w-100 d-flex align-items-center justify-content-evenly">
@@ -617,8 +617,11 @@
                                         <!-- <video id="dogah-img">
                                             <source src="https://www.aparat.com/v/IJN5G" controls/>
                                         </video> -->
-                                        <iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[0].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true">
-                                        </iframe>
+                                        <!--<iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[0].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true">
+                                        </iframe>-->
+                                        <video id="dogah-img" src="https://www.aparat.com/v/IJN5G" style="border:none; height:100%; width: 100%;" controls >
+                                            <!-- <source src="https://www.aparat.com/v/IJN5G" type="video/webm" controls/> -->
+                                        </video>
                                     </a>
                                 </div>
                                 <div class="box-after-line"></div>
@@ -654,8 +657,11 @@
                                 <div class="work-wrapper">
                                     <a href="/work-omdane.html" class="isqi" onclick="event.preventDefault()">
                                         <!-- <img id="isqi-img" src="~/client/imgs/works/isqi2.svg" /> -->
-                                        <iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[1].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" controls>
-                                        </iframe>
+                                        <!--<iframe id="dogah-img" style="border:none; height:100%; width: 100%;" src="@Model[1].URLVideo" allowFullScreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" controls>
+                                        </iframe>-->
+                                        <video id="dogah-img" src="https://www.aparat.com/v/IJN5G" style="border:none; height:100%; width: 100%;" controls >
+                                            <!-- <source src="https://www.aparat.com/v/IJN5G" type="video/webm" controls/> -->
+                                        </video>
                                     </a>
                                 </div>
                                 <div class="box-after-line"></div>
@@ -1272,7 +1278,7 @@
 
 
         </main>
-        <footer class="main-footer">
+        <footer class="main-footer scroll-page-footer">
             <div class="footer-wrapper test-wrapper">
                 <div class="footer-highlight">
                 </div>

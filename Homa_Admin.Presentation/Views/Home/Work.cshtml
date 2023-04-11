@@ -256,12 +256,18 @@
                                         }
                                     </ul>
                                 </div>
-                                <div class="show-more-btn-wrapper">
-                                    <button onclick="showMoreItems(this)">
-                                        More
-                                    </button>
 
-                                </div>
+                                @if(workByItem.Count < 6) {
+                                    <div></div>
+                                }
+                                else {
+                                    <div class="show-more-btn-wrapper">
+                                        <button onclick="showMoreItems(this)">
+                                            More
+                                        </button>
+                                    </div>
+                                 }
+                                
                                 <div class="tab-content logo-tab-content mt-50">
                                     @for (int i = 0; i < workByItem.Count; i++)
                                     {

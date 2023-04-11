@@ -3,10 +3,11 @@
     ViewData["Title"] = "Homa Agency | Branding";
     Layout = "~/Views/Shared/_ClientLayout.cshtml";
     string firstURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
-    string secondURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
-    string thirdUrl = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+   // string secondURL = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
+   // string thirdUrl = "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js";
     BrandingPhase[] brandingPhases = TempData["brandingPhase"] as BrandingPhase[];
 }@*
+
 
 <body class="branding-body">
     <div class="lottie-file-wrapper">
@@ -451,7 +452,7 @@
     <script src="~/client/js/test.js"></script>
 </body>*@
 <link rel="stylesheet" href="~/client/css/main.homa.css" />
-
+<script src="@firstURL"></script>
 <body class="branding-body">
     <div class="lottie-file-wrapper">
         <lottie-player id="lotti-file" src="~/client/imgs/preloader/Homa-Baal-Loading.json" background="transparent" speed="1" loop autoplay></lottie-player>
