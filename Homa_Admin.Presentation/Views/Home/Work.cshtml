@@ -4,10 +4,9 @@
     Layout = "~/Views/Shared/_ClientLayout.cshtml";
     List<WorkByItem> workByItem = TempData["WorkByItem"] as List<WorkByItem>;
     workByItem = workByItem.OrderBy(e => e.DateCreated).ToList();
-
+    string By = TempData["By"].ToString();
 }
 <link rel="stylesheet" href="~/client/css/main.homa.css">
-
 <body>
     <header class="main-header">
         <nav class="main-navbar navbar contact-header-navbar">
@@ -15,7 +14,7 @@
                 <ul class="navbar-nav">
 
                     <li class="nav-item">
-                        <a href="index.html" class="navbar-brand">
+                        <a asp-action="Index" asp-controller="Home" class="navbar-brand">
                             <!-- <div class="text-wrapper mr-3"> -->
                             <div class="text-wrapper">
                                 <!-- <p class="header-homa-text">homa</p>
@@ -45,7 +44,7 @@
                             <span class="cross-lines2"></span>
                             <!-- <p class="click-text">click</p> -->
                         </button>
-                        <a href="index.html" class="nav-link text-muted language-text fw-900">
+                        <a asp-action="Index" asp-controller="Home" class="nav-link text-muted language-text fw-900">
                             FA
                         </a>
                     </li>
@@ -166,13 +165,13 @@
 
                             <li class="nav-item">
                                 <!-- <a class="nav-link active" data-bs-toggle="tab" onclick="hideItemPanel()" role="tab" href="#byBrands"> -->
-                                <a class="nav-link active by-brands-link view-type-links" data-bs-toggle="tab" role="tab" href="#byBrands" onclick="changeFooterNav(this)">
+                                <a class="nav-link @(By=="Brands"?"active":"") by-brands-link view-type-links" href="/Work?By=Brands" @*onclick="changeFooterNav(this)"*@>
                                     <h3>View by Brands</h3>
                                 </a>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link by-items-link view-type-links" data-bs-toggle="tab" role="tab" href="#byItems" onclick="changeFooterNav(this)">
+                                <a class="nav-link  @(By=="Items"?"active":"") by-items-link view-type-links"     href="/Work?By=Items" @*onclick="changeFooterNav(this)"*@>
                                     <h3>View by Items</h3>
                                 </a>
                             </li>
@@ -185,13 +184,13 @@
 
                         <li class="nav-item">
                             <!-- <a class="nav-link active" data-bs-toggle="tab" onclick="hideItemPanel()" role="tab" href="#byBrands"> -->
-                            <a class="nav-link active by-brands-link view-type-links view-type-links-mobile" data-bs-toggle="tab" role="tab" href="#byBrands" onclick="changeFooterNavMobile(this)">
+                            <a class="nav-link @(By=="Brands"?"active":"") by-brands-link view-type-links view-type-links-mobile" href="/Work?By=Brands">
                                 <h3>View by Brands</h3>
                             </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link by-items-link view-type-links view-type-links-mobile" data-bs-toggle="tab" role="tab" href="#byItems" onclick="changeFooterNavMobile(this)">
+                            <a class="nav-link @(By=="Items"?"active":"") by-items-link view-type-links view-type-links-mobile" href="/Work?By=Items">
                                 <h3>View by Items</h3>
                             </a>
                         </li>
@@ -202,7 +201,7 @@
                     <div class="card-body">
                         <div class="tab-content work-tab-content">
 
-                            <div class="tab-pane by-brands-pane fade show active" role="tabpanel" id="byBrands">
+                            <div class="tab-pane by-brands-pane     @(By=="Brands"?"show active":"fade") "  >
                                 <!-- <div class="row work-brands-row row-cols-3 mb-50"> -->
                                 <div class="work-brands-row d-flex flex-wrap mb-50">
                                     @foreach (var item in Model)
@@ -243,7 +242,7 @@
 
                             </div>
 
-                            <div class="tab-pane by-items-pane fade" role="tablist" id="byItems">
+                            <div class="tab-pane by-items-pane   @(By=="Items"?"show active":"fade") " >
                                 <div id="items-container" class="items-container">
                                     <ul class="d-flex nav nav-tabs">
                                         @for (int i = 0; i < workByItem.Count; i++)
@@ -388,13 +387,13 @@
                                         <a asp-action="Index" asp-controller="Home" class="nav-link">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link active">WORKS by Brands</a>
+                                        <a  href="/Work?By=Brands" class="nav-link view-type-navs @(By=="Brands"?"active":"")">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a  href="/Work?By=Items" class="nav-link view-type-navs  @(By=="Items"?"active":"")">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="ContactUs" class="nav-link">CONTACT</a>
@@ -411,10 +410,10 @@
                                         <a asp-action="Index" asp-controller="Home" class="nav-link ">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link active">WORKS by Brands</a>
+                                        <a href="/Work?By=Brands" class="nav-link view-type-navs-mobile @(By=="Brands"?"active":"")">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a href="/Work?By=Items" class="nav-link view-type-navs-mobile  @(By=="Items"?"active":"")">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
@@ -431,6 +430,41 @@
                                         <a asp-action="CareersPage" class="nav-link">CAREERS</a>
                                     </li>
                                 </ul>
+
+                              @*  @section JavaScript{
+                                    const viewType = document.querySelectorAll(".view-type-links");
+                                    const viewTypeNavs = document.querySelectorAll(".view-type-navs");
+                                    const viewTypeMobile = document.querySelectorAll(".view-type-links-mobile");
+                                    const viewTypeNavsMobile = document.querySelectorAll(".view-type-navs-mobile");
+                                    const changeFooterNav = (e) =>
+                                        if (e.classList.contains("by-brands-link"))
+                                        {
+                                            viewTypeNavs[0].classList.add("active");
+                                            viewTypeNavs[1].classList.remove("active");
+                                        }
+                                        else
+                                        {
+                                            viewTypeNavs[0].classList.remove("active");
+                                            viewTypeNavs[1].classList.add("active");
+                                        }
+                                    
+                                        const changeFooterNavMobile = (e) =>
+                                        {
+                                                           
+
+                                        if (e.classList.contains("by-brands-link"))
+                                            {
+                                                viewTypeNavsMobile[0].classList.add("active");
+                                                viewTypeNavsMobile[1].classList.remove("active");
+                                            }
+                                            else
+                                            {
+                                                viewTypeNavsMobile[0].classList.remove("active");
+                                                viewTypeNavsMobile[1].classList.add("active");
+                                            }
+                                        }
+                                    }*@
+                               
                             </nav>
                             <!-- <nav class="footer-nav col-12">
                                 <ul class="list-unstyled navbar-nav flex-column col-4">

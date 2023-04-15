@@ -93,8 +93,9 @@ namespace Homa_Admin.Presentation.Controllers
         #region Work
 
         [Route("Work")]
-        public async Task<IActionResult> Work()
+        public async Task<IActionResult> Work(string By = "Brands")
         {
+            TempData["By"] = By;
             TempData["WorkByItem"] = await _workBrandByItemRepository.GetAllEntitiesAsync();
             return View(await _workBrandRepository.GetAllEntitiesAsync());
         }

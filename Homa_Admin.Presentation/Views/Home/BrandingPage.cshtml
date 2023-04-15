@@ -487,7 +487,7 @@
                 <ul class="navbar-nav">
 
                     <li class="nav-item">
-                        <a href="index.html" class="navbar-brand">
+                        <a asp-action="Index" asp-controller="Home" class="navbar-brand">
                             <!-- <div class="text-wrapper mr-3"> -->
                             <div class="text-wrapper">
                                 <!-- <p class="header-homa-text">homa</p>
@@ -517,7 +517,7 @@
                             <span class="cross-lines2"></span>
                             <!-- <p class="click-text">click</p> -->
                         </button>
-                        <a href="index.html" class="nav-link text-muted language-text fw-900">
+                        <a asp-action="Index" asp-controller="Home" class="nav-link text-muted language-text fw-900">
                             FA
                         </a>
                     </li>
@@ -639,7 +639,7 @@
                         </div>
 
                     </div>
-                    <button class="top-arrow-detail arrow-detail" onclick="showTop()"></button>
+                    <button class="top-arrow-detail d-none arrow-detail" onclick="showTop()"></button>
                     <div class="basic-branding-container">
                         <div class="content-wrapper p-0 col-7">
                             @Html.Raw(Model.BrandingTitle)
@@ -648,8 +648,8 @@
                             <img src="~/client/imgs/branding/branding-homa.svg" />
                         </div>
                     </div>
-                    <button class="bottom-arrow-detail arrow-detail" onclick="showBottom(this)"></button>
-                    <button class="start-branding-section" onclick="MoveToStep1()">Start</button>
+                    <button class="bottom-arrow-detail d-none arrow-detail" onclick="showBottom(this)"></button>
+                    <button class="start-branding-section d-none" onclick="MoveToStep1()">Start</button>
                 </div>
             </section>
             <div class="branding-indicators-wrapper">
@@ -982,13 +982,13 @@
                                         <a asp-action="Index" class="nav-link ">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        <a href="/Work?By=Brands" class="nav-link">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a href="/Work?By=Items" class="nav-link">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="ContactUs" class="nav-link">CONTACT</a>
@@ -1005,10 +1005,10 @@
                                         <a asp-action="Index" class="nav-link ">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        <a href="/Work?By=Brands" class="nav-link">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a href="/Work?By=Items" class="nav-link">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="BrandingPage" class="nav-link active">BRANDING</a>

@@ -90,17 +90,40 @@ const MoveToSec5 = () => {
     }
 }
 
+window.addEventListener("load", () => {
+    const textBox = document.getElementById("mainText");
+    const showMoreBtn = document.getElementById("mainText-show-more");
+    
+    console.log(textBox.clientHeight);
+    if (textBox.clientHeight >= 180) {
+        textBox.classList.remove("remove-shadow");
+        showMoreBtn.style = `visibility: visible; opacity: 1`;
+    }
+    else {
+        textBox.classList.add("remove-shadow");
+        showMoreBtn.style = `visibility: hidden; opacity: 0`;
+        // showMoreBtn.classList.remove("test")
+    }
 
-// const textBox = document.getElementById("mainText");
-// const showMoreBtn = document.getElementById("mainText-show-more");
-// console.log(textBox.clientHeight);
-// if(textBox.clientHeight >= 181) {
-//   showMoreBtn.classList.add("test")
-// }
-// else {
-//   showMoreBtn.classList.remove("test")
-// }
+    
 
+
+
+})
+
+window.addEventListener("load", () => {
+    const careerTextBox = document.getElementById("careerMainText");
+    const careerShowMore = document.getElementById("careerShowMore");
+    if (careerTextBox.clientHeight >= 180) {
+        careerTextBox.classList.remove("remove-shadow");
+        careerShowMore.style = `visibility: visible; opacity: 1`;
+    }
+    else {
+        careerTextBox.classList.add("remove-shadow");
+        careerShowMore.style = `visibility: hidden; opacity: 0`;
+        // showMoreBtn.classList.remove("test")
+    }   
+})
 
 window.addEventListener("load", () => {
     // window.scrollTo(0, 0);
@@ -213,10 +236,13 @@ window.addEventListener("scroll", () => {
     if (wholeFinalPhraseWrapper) {
         if (previousPhraseIndex > currentPharseIndex) {
             wholeFinalPhraseWrapper.style = `overflow: hidden`;
+            console.log("if")
         } else {
             wholeFinalPhraseWrapper.style = `overflow: visible`;
+            console.log("else")
         }
         previousPhraseIndex = currentPharseIndex;
+        console.log("out")
     }
 });
 
@@ -853,6 +879,8 @@ window.addEventListener("scroll", () => {
                 clientsArrow.style.transform = `translateX(${Index - 1575 >= 13 ? "13" : Index - 1575
                     }%)`;
                 clientsArrow.style.transition = `all 0.3s ease-in-out`;
+                otherClientsLinkWrapper.style = `z-index:${parseInt((Index - 1575) / 100)}`
+
             } else {
                 otherClientsLink.classList.remove("show");
                 // afterClientsLine.style.transition = `all 0.2s ease-in-out`;
@@ -860,6 +888,7 @@ window.addEventListener("scroll", () => {
                 otherClientsLink.style.transform = `translate(0% , -56%)`;
                 clientsArrow.style.opacity = `${(Index - Index) / 10}`;
                 afterClientsLine.style.width = `${Index - Index}%`;
+                otherClientsLinkWrapper.style = `z-index:0`
             }
         }
         else if (window.innerWidth <= 500) {
@@ -875,7 +904,9 @@ window.addEventListener("scroll", () => {
                 clientsArrow.style.transform = `translateX(${Index - 1560 >= 13 ? "13" : Index - 1560
                     }%)`;
                 clientsArrow.style.transition = `all 0.3s ease-in-out`;
+                otherClientsLinkWrapper.style = `z-index:${parseInt((Index - 1560) / 100)}`
             } else {
+                otherClientsLinkWrapper.style = `z-index:0`;
                 otherClientsLink.classList.remove("show");
                 // afterClientsLine.style.transition = `all 0.2s ease-in-out`;
                 clientsArrow.classList.remove("show");
@@ -898,6 +929,8 @@ window.addEventListener("scroll", () => {
                 clientsArrow.style.transform = `translateX(${Index - 1545 >= 13 ? "13" : Index - 1545
                     }%)`;
                 clientsArrow.style.transition = `all 0.3s ease-in-out`;
+                otherClientsLinkWrapper.style = `z-index:${parseInt((Index - 1545) / 100)}`
+
             } else {
                 otherClientsLink.classList.remove("show");
                 // afterClientsLine.style.transition = `all 0.2s ease-in-out`;
@@ -905,6 +938,7 @@ window.addEventListener("scroll", () => {
                 otherClientsLink.style.transform = `translate(0% , -56%)`;
                 clientsArrow.style.opacity = `${(Index - Index) / 10}`;
                 afterClientsLine.style.width = `${Index - Index}%`;
+                otherClientsLinkWrapper.style = `z-index:0`;
             }
         }
         else if (window.innerWidth < 1300) {
@@ -3395,11 +3429,22 @@ window.addEventListener("scroll", () => {
 
         }
 
+
+
         if (Index > 2494) {
+            wholeLastPhrases.style.transform = `translateY(-${(Index - (2494 + increament)) * 3 <= 50 ? "50" : (Index - (2494 + increament)) * 3
+                }%)`;
+            // mainFooter.style.transform = `translateY(-${(Index - (2472+increament)) * 3 >= 100 ? "100" : (Index - (2472+increament)) * 3}%)`;
+            wholeLastPhrases.style.transition = `all 2s 0 linear`;
+            // mainFooter.style.transform = `translateY(-${(Index - (2472+increament)) * 3 >= 100 ? "100" : (Index - (2472+increament)) * 3}%)`;
+            wholeLastPhrases.style.transition = `all 2s 0 linear`;
             mainFooter.style.transform = `translateY(-${(Index - (2494 + increament)) * 3 >= 100 ? "100" : (Index - (2494 + increament)) * 3}%)`;
             mainFooter.style.transition = `all 2s 0 linear`
         }
         else {
+            wholeLastPhrases.style.transition = `all 2s 0 linear`;
+            wholeLastPhrases.style.transform = `translateY(0%)`;
+            wholeLastPhrases.style.transition = `all 2s 0 linear`;
             mainFooter.style.transform = `translateY(100%)`;
             mainFooter.style.transition = `all 2s 0 linear`;
         }

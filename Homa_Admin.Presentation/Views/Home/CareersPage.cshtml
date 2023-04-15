@@ -237,7 +237,7 @@
 
                                             @careersFirstTabContent.FirstDescription
                                         </p>
-                                        <button class="more-less-btn" onclick="showWholeTxtCareer(this)">
+                                        <button id="careerShowMore" class="more-less-btn" onclick="showWholeTxtCareer(this)">
                                             More
                                         </button>
                                         <script>
@@ -374,13 +374,13 @@
                                         <a asp-action="Index" asp-controller="Home" class="nav-link">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        <a href="/Work?By=Brands" class="nav-link">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="AboutUsPage" class="nav-link">ABOUT</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a href="/Work?By=Items" class="nav-link">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="ContactUs" class="nav-link">CONTACT</a>
@@ -397,10 +397,10 @@
                                         <a asp-action="Index" asp-controller="Home" class="nav-link ">HOME</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Brands</a>
+                                        <a href="/Work?By=Brands" class="nav-link">WORKS by Brands</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a asp-action="Work" class="nav-link">WORKS by Items</a>
+                                        <a href="/Work?By=Items" class="nav-link">WORKS by Items</a>
                                     </li>
                                     <li class="nav-item">
                                         <a asp-action="BrandingPage" class="nav-link">BRANDING</a>
